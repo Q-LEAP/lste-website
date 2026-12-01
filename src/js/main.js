@@ -709,7 +709,11 @@
   // soon; the /register/ #workshops section then needs its `hidden`
   // attribute back.
   const WORKSHOP_BOOKING_OPEN = true;
-  const bookingOf = (session) => (WORKSHOP_BOOKING_OPEN ? session.booking : '');
+  // LSTE 2026 is over (post-event mode since 2026-12-01): the grid is an
+  // archive, so no "Book a seat" badge, no Odoo link and no "booking opens
+  // soon" note either. Set back to false once the 2027 programme is in.
+  const PROGRAMME_IS_ARCHIVE = true;
+  const bookingOf = (session) => (WORKSHOP_BOOKING_OPEN && !PROGRAMME_IS_ARCHIVE ? session.booking : '');
   const TBA = 'Details coming soon';
   const TALK = '20-minute talk followed by 10 minutes of Q&A.';
   // Programme v4 (client, 2026-11-10): opening 13:30-13:45 and closing
@@ -1177,7 +1181,7 @@
           // Workshops: book the seat right from the programme.
           const ctaEl = document.getElementById('session-modal-cta');
           if (ctaEl) {
-            ctaEl.hidden = session.track !== 'workshop';
+            ctaEl.hidden = session.track !== 'workshop' || PROGRAMME_IS_ARCHIVE;
             ctaEl.textContent = '';
             if (session.track === 'workshop') {
               if (bookingOf(session)) {

@@ -1,9 +1,9 @@
 # LSTE - Luxembourg Software Testing Event
 
 > Luxembourg's annual software testing and QA conference, organised by Q-Leap.
-> 8th edition: 26 November 2026, 13:00-21:00,
+> 9th edition: Thursday 25 November 2027, 13:00-21:00,
 > Hôtel Parc Belle-Vue, Luxembourg City. Free to attend, registration required.
-> Running since 2014. 280+ attendees at the 6th edition (2024).
+> Running since 2014. 8th edition held on 26 November 2026 (460 registrations).
 > Not a general tech conference: one afternoon dedicated to software testing
 > and quality, for practitioners from Luxembourg, France, Belgium and Germany.
 
@@ -11,10 +11,10 @@
 
 - [Accueil](https://www.lste.lu/) : l'événement, la date, le lieu, l'inscription gratuite
 - [Billetterie](https://www.lste.lu/register/) : inscription gratuite, contenu du ticket, FAQ
-- [Programme](https://www.lste.lu/schedule/) : déroulé de la journée
-- [Speakers](https://www.lste.lu/speakers/) : les intervenants confirmés
+- [Programme](https://www.lste.lu/schedule/) : programme 2026 (archive), le programme 2027 sera annoncé ici
+- [Speakers](https://www.lste.lu/speakers/) : les intervenants de 2026, ceux de 2027 seront annoncés ici
 - [Lieu](https://www.lste.lu/venue/) : adresse, accès, transports, accessibilité
-- [Appel à speakers](https://www.lste.lu/call-for-speakers/) : clos, le programme 2026 est en ligne
+- [Appel à speakers](https://www.lste.lu/call-for-speakers/) : proposer une intervention pour LSTE 2027
 - [Devenir sponsor](https://www.lste.lu/become-a-sponsor/) : formules et audience
 - [Éditions passées](https://www.lste.lu/previous-editions/) : historique depuis 2014
 - [News & Press](https://www.lste.lu/news/) : actualités, couverture presse, annonces des partenaires et articles hebdomadaires sur le test logiciel
