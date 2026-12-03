@@ -1,5 +1,23 @@
 [
   {
+    "id": "silicon-lste-2026-ai-speeds-up-developers",
+    "date": "2026-12-01",
+    "category": "press-coverage",
+    "source_type": "external",
+    "content_type": "article",
+    "title": "At LSTE, AI Speeds Up Developers. Testers Feel The Squeeze",
+    "excerpt": "Silicon Luxembourg reports from LSTE 2026: Olivier Denoo (ISTQB, CFTL), Julien Desmulier (Q-Leap) and Avanti Sharma agree that AI speeds up the work, but humans must stay at the centre of testing.",
+    "url": "https://www.siliconluxembourg.lu/at-lste-ai-speeds-up-developers-testers-feel-the-squeeze/",
+    "image": {
+      "src": "olivier-denoo-lste-2026-silicon-interview",
+      "variants": true,
+      "width": 800,
+      "height": 597,
+      "alt": "Olivier Denoo speaking on stage in front of the LSTE banner at LSTE 2026"
+    },
+    "source_name": "Silicon Luxembourg"
+  },
+  {
     "id": "lste-2026-thank-you",
     "date": "2026-12-01",
     "category": "lste-news",
