@@ -8,7 +8,7 @@ redirect_from:
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>LSTE 2024: 6th Edition Recap</title>
-  <meta name="description" content="LSTE 2024, the 6th Luxembourg Software Testing Event: 280+ registrations on 14 November 2024 at the Digital Learning Hub, Esch-Belval. Programme, photos, sponsors and press coverage.">
+  <meta name="description" content="LSTE 2024, the 6th Luxembourg Software Testing Event, on 14 November 2024 at the Digital Learning Hub, Esch-Belval: 280+ registrations, programme, photos.">
   <link rel="canonical" href="https://www.lste.lu/previous-editions/edition-2024/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="LSTE 2024: 6th Edition Recap">
@@ -23,7 +23,7 @@ redirect_from:
   <link rel="preload" href="../../assets/fonts/space-grotesk-variable.woff2?v=a0d054c4" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../assets/fonts/hanken-grotesk-variable.woff2?v=e9201edd" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../assets/fonts/jetbrains-mono-500.woff2?v=615a7673" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../assets/css/styles.css?v=6afbec5f">
+<link rel="stylesheet" href="../../assets/css/styles.css?v=f0fe2e76">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -55,30 +55,32 @@ redirect_from:
 <!--NAV_START-->
 <noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
 <a class="skip-link" href="#main">Skip to content</a>
-<header class="site-header" id="site-header">
+<header class="site-header" id="site-header" lang="en">
   <div class="container">
     <a class="site-logo" href="../../index.html" aria-label="LSTE home">
       <img src="../../assets/img/lste-logo-white.svg?v=cf8d3ff3" alt="LSTE, Luxembourg Software Testing Event" width="128" height="32" loading="eager" fetchpriority="high">
       <span class="site-logo__tag">25 Nov 2027</span>
     </a>
 
-    <!-- Registration-focused header (client brief, 2026-10-09): logo on the
-         left, then free space, then Programme / Speakers / Venue / More and
-         the ticket button on the far right (margin-left:auto on .main-nav,
-         see components.css). More holds About, Previous Editions, Gallery
-         and Contact only. Sponsors, Become a Sponsor, Call for Speakers and
-         News & Press are footer-only. -->
+    {% comment %} Sponsor-search mode for LSTE 2027 (client brief, 2026-12-07), same
+         approach as the July 2026 sponsor phase: "Become a sponsor" is back
+         in the main nav, Call for Speakers joins More. Layout unchanged from
+         the 2026-10-09 registration-focused header: logo left, links and
+         ticket button on the far right (margin-left:auto on .main-nav, see
+         components.css). Sponsors and News & Press stay footer-only. {% endcomment %}
     <nav class="main-nav" aria-label="Primary">
       <ul class="main-nav-list">
         <li><a class="main-nav-link" href="../../schedule/index.html">Programme</a></li>
         <li><a class="main-nav-link" href="../../speakers/index.html">Speakers</a></li>
         <li><a class="main-nav-link" href="../../venue/index.html">Venue</a></li>
+        <li><a class="main-nav-link" href="../../become-a-sponsor/index.html">Become a sponsor</a></li>
         <li class="main-nav-item--dropdown">
           <button type="button" class="main-nav-link main-nav-link--dropdown" id="nav-more-trigger" aria-expanded="false" aria-haspopup="true" aria-controls="nav-more-menu">More <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></button>
           <ul class="main-nav-dropdown" id="nav-more-menu" aria-labelledby="nav-more-trigger" hidden>
             <li><a href="../../about/index.html">About LSTE</a></li>
             <li><a href="../../previous-editions/index.html">Previous Editions</a></li>
             <li><a href="../../gallery/index.html">Gallery</a></li>
+            <li><a href="../../call-for-speakers/index.html">Call for Speakers</a></li>
             <li><a href="../../contact/index.html">Contact</a></li>
           </ul>
         </li>
@@ -94,13 +96,15 @@ redirect_from:
   </div>
 </header>
 
-<!-- Mobile menu (client brief, 2026-10-09): Programme, Speakers, Venue and
-     the ticket button only; every other page is in the footer. -->
-<div class="mobile-nav-panel" id="mobile-nav-panel">
+{% comment %} Mobile menu (client brief, 2026-10-09; sponsor-search mode 2026-12-07):
+     Programme, Speakers, Venue, Become a sponsor and the ticket button;
+     every other page is in the footer. {% endcomment %}
+<div class="mobile-nav-panel" id="mobile-nav-panel" lang="en">
   <ul class="mobile-nav-list">
     <li><a href="../../schedule/index.html">Programme</a></li>
     <li><a href="../../speakers/index.html">Speakers</a></li>
     <li><a href="../../venue/index.html">Venue</a></li>
+    <li><a href="../../become-a-sponsor/index.html">Become a sponsor</a></li>
     <li><a class="btn btn--primary btn--block" href="../../register/index.html">Get your free ticket</a></li>
   </ul>
 </div>
@@ -109,14 +113,14 @@ redirect_from:
 
 <main id="main">
 
-  <!-- Rebuilt 2026-09-30 from confirmed sources only, replacing the
+  {% comment %} Rebuilt 2026-09-30 from confirmed sources only, replacing the
        "recap coming soon" placeholder: the official 2024 programme supplied
        by the client, and the published press coverage linked below (6th
        edition, Digital Learning Hub, Esch-Belval). 280+ registrations is the
        client's figure (2026-09-30), matching Silicon Luxembourg's "over 280
        professionals"; the "350+" shown before was wrong.
        Photos are the Silicon Luxembourg event photos already on the site.
-       Don't add a figure, time or name that isn't in one of those. -->
+       Don't add a figure, time or name that isn't in one of those. {% endcomment %}
   <section class="page-hero">
     <div class="container">
       <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../../index.html">Home</a><span class="sep" aria-hidden="true">/</span><a href="../../previous-editions/index.html">Previous Editions</a><span class="sep" aria-hidden="true">/</span><span aria-current="page">LSTE 2024</span></nav>
@@ -194,7 +198,7 @@ redirect_from:
     </div>
   </section>
 
-  <!-- 2024 Sponsors & Partners (2026-09-30, client brief): three tiers,
+  {% comment %} 2024 Sponsors & Partners (2026-09-30, client brief): three tiers,
        never one flat wall. Gold in the large tiles with a gold edge,
        Silver in the standard tiles, Partners in the compact ones under a
        neutral cyan rule (the homepage's tier headings and .sponsor-strip
@@ -204,7 +208,7 @@ redirect_from:
        redirects to Thales), CTG, Smartesting and the Digital Learning Hub
        from their official sites, and DEO's symbol from deo.dev (it has no
        wordmark, so the name sits next to it). Excellium and the Luxembourg
-       Testing Board have no tile link: no working official URL. -->
+       Testing Board have no tile link: no working official URL. {% endcomment %}
   <section class="section section--alt edition-sponsors" aria-labelledby="sponsors-heading">
     <div class="container">
       <div class="section-head section-head--left reveal">
@@ -244,9 +248,9 @@ redirect_from:
     </div>
   </section>
 
-  <!-- Press coverage (2026-09-30): third-party proof of the event, linked
+  {% comment %} Press coverage (2026-09-30): third-party proof of the event, linked
        out, never reproduced. Split into event and pre-event coverage, copy
-       as supplied by the client the same day. URLs checked on 2026-09-30. -->
+       as supplied by the client the same day. URLs checked on 2026-09-30. {% endcomment %}
   <section class="section" aria-labelledby="press-heading">
     <div class="container">
       <div class="section-head section-head--left reveal">
@@ -302,8 +306,8 @@ redirect_from:
     </div>
   </section>
 
-  <!-- Programme: the official 2024 programme supplied by the client
-       (2026-09-30). Times exactly as given; nothing inferred. -->
+  {% comment %} Programme: the official 2024 programme supplied by the client
+       (2026-09-30). Times exactly as given; nothing inferred. {% endcomment %}
   <section class="section section--alt" id="programme" aria-labelledby="programme-heading">
     <div class="container">
       <div class="section-head section-head--left reveal">
@@ -314,7 +318,7 @@ redirect_from:
       </div>
       <div class="grid grid--2">
         <div>
-          <h3 style="margin-bottom:var(--space-4);">Tutorials &mdash; 10:00&ndash;13:00</h3>
+          <h3 style="margin-bottom:var(--space-4);">Tutorials, 10:00&ndash;13:00</h3>
           <div class="timeline reveal">
             <div class="timeline__item timeline__item--demo">
               <span class="timeline__time">10:00&ndash;13:00</span>
@@ -328,7 +332,7 @@ redirect_from:
               <span class="timeline__time">10:00&ndash;13:00</span>
               <span class="timeline__marker"><span class="timeline__dot" aria-hidden="true"></span></span>
               <div class="timeline__content">
-                <p class="timeline__title">Modern Web Automation &mdash; Playwright vs Selenium</p>
+                <p class="timeline__title">Modern Web Automation: Playwright vs Selenium</p>
                 <span class="timeline__speaker">Jo&atilde;o Portugues, Test Automation Expert at Testing Factory, POST Group</span>
               </div>
             </div>
@@ -343,7 +347,7 @@ redirect_from:
           </div>
         </div>
         <div>
-          <h3 style="margin-bottom:var(--space-4);">Keynotes &amp; exhibition booth area &mdash; from 14:00</h3>
+          <h3 style="margin-bottom:var(--space-4);">Keynotes &amp; exhibition booth area, from 14:00</h3>
           <div class="timeline reveal">
             <div class="timeline__item">
               <span class="timeline__time">14:00&ndash;14:15</span>
@@ -358,7 +362,7 @@ redirect_from:
               <span class="timeline__marker"><span class="timeline__dot" aria-hidden="true"></span></span>
               <div class="timeline__content">
                 <p class="timeline__title">Automation Testing at POST Luxembourg Testing Factory</p>
-                <span class="timeline__speaker">C&eacute;dric Groscolas, Test Manager &mdash; POST Testing Factory @ POST Luxembourg</span>
+                <span class="timeline__speaker">C&eacute;dric Groscolas, Test Manager, POST Testing Factory @ POST Luxembourg</span>
               </div>
             </div>
             <div class="timeline__item">
@@ -379,7 +383,7 @@ redirect_from:
               <span class="timeline__marker"><span class="timeline__dot" aria-hidden="true"></span></span>
               <div class="timeline__content">
                 <p class="timeline__title">Application Testing &amp; Application Security: Overview of the Possibilities When We Combine Both</p>
-                <span class="timeline__speaker">Dominique Righetto, Subject Matter Expert &mdash; Application Security domain, Excellium Services</span>
+                <span class="timeline__speaker">Dominique Righetto, Subject Matter Expert, Application Security domain, Excellium Services</span>
               </div>
             </div>
             <div class="timeline__item">
@@ -390,9 +394,9 @@ redirect_from:
                 <span class="timeline__speaker">Olivier Destenay, Staffing and Business Development Manager, CTG, &amp; Mehdi Djendli, Project Manager at StarDust Testing, NSI Group</span>
               </div>
             </div>
-            <!-- PENDING (2026-09-30): the client's programme text stops at
+            {% comment %} PENDING (2026-09-30): the client's programme text stops at
                  "16:45–17:15 — Achieving Quality at Speed with GenAI in…";
-                 the remaining sessions are added once the client sends them. -->
+                 the remaining sessions are added once the client sends them. {% endcomment %}
           </div>
         </div>
       </div>
@@ -400,7 +404,7 @@ redirect_from:
   </section>
 
 
-  <!-- Small next-step links instead of a closing CTA banner (2026-10-01). -->
+  {% comment %} Small next-step links instead of a closing CTA banner (2026-10-01). {% endcomment %}
   <nav class="edition-nav" aria-label="Editions">
     <div class="container edition-nav__inner">
       <a class="back-link" href="../../previous-editions/index.html"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> Back to Previous Editions</a>
@@ -410,7 +414,7 @@ redirect_from:
 </main>
 
 <!--FOOTER_START-->
-<footer class="site-footer">
+<footer class="site-footer" lang="en">
   <div class="container">
     <div class="footer-grid">
       <div class="footer-brand">

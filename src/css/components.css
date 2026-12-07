@@ -158,6 +158,14 @@
 @media (min-width: 1024px) {
   .main-nav { display: block; margin-left: auto; margin-right: var(--space-4); }
 }
+/* Sponsor-search mode (2026-12-07) adds "Become a sponsor" to the nav: keep
+   every label on one line and tighten the gaps until the header is wide
+   enough for the full spacing. */
+@media (min-width: 1024px) and (max-width: 1199px) {
+  .main-nav-list { gap: var(--space-4); }
+  .main-nav { margin-right: var(--space-3); }
+}
+.main-nav-link { white-space: nowrap; }
 .main-nav-link {
   font-family: var(--font-mono);
   font-weight: 500;
@@ -737,3 +745,19 @@
   cursor: pointer;
 }
 .footer-bottom .js-cookie-settings:hover { color: #fff; }
+
+/* Archive notice: a short banner at the top of an out-of-date article that
+   points to its newer counterpart (first used 2026-12-07 on
+   /news/what-to-expect-from-lste-2026/). */
+.archive-notice {
+  display: flex;
+  gap: var(--space-3);
+  align-items: baseline;
+  margin: 0 0 var(--space-6);
+  padding: var(--space-4) var(--space-5);
+  border-left: 3px solid var(--color-lime);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  color: var(--color-body-text);
+}
+.archive-notice a { font-weight: 600; }

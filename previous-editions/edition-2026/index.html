@@ -6,7 +6,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>LSTE 2026: 460 registrations, 8th edition</title>
-  <meta name="description" content="LSTE 2026, the 8th Luxembourg Software Testing Event, on 26 November 2026 at the H&ocirc;tel Parc Belle-Vue: 460 registrations, 7 keynotes, 6 workshops, 19 sponsors and partners. Speakers, programme and photos.">
+  <meta name="description" content="LSTE 2026, the 8th Luxembourg Software Testing Event, on 26 November 2026 at Hôtel Parc Belle-Vue: 460 registrations, 7 keynotes, 6 workshops and photos.">
   <link rel="canonical" href="https://www.lste.lu/previous-editions/edition-2026/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="LSTE 2026: 460 registrations, 8th edition">
@@ -21,7 +21,7 @@
   <link rel="preload" href="../../assets/fonts/space-grotesk-variable.woff2?v=a0d054c4" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../assets/fonts/hanken-grotesk-variable.woff2?v=e9201edd" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../assets/fonts/jetbrains-mono-500.woff2?v=615a7673" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../assets/css/styles.css?v=6afbec5f">
+<link rel="stylesheet" href="../../assets/css/styles.css?v=f0fe2e76">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -53,30 +53,32 @@
 <!--NAV_START-->
 <noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
 <a class="skip-link" href="#main">Skip to content</a>
-<header class="site-header" id="site-header">
+<header class="site-header" id="site-header" lang="en">
   <div class="container">
     <a class="site-logo" href="../../index.html" aria-label="LSTE home">
       <img src="../../assets/img/lste-logo-white.svg?v=cf8d3ff3" alt="LSTE, Luxembourg Software Testing Event" width="128" height="32" loading="eager" fetchpriority="high">
       <span class="site-logo__tag">25 Nov 2027</span>
     </a>
 
-    <!-- Registration-focused header (client brief, 2026-10-09): logo on the
-         left, then free space, then Programme / Speakers / Venue / More and
-         the ticket button on the far right (margin-left:auto on .main-nav,
-         see components.css). More holds About, Previous Editions, Gallery
-         and Contact only. Sponsors, Become a Sponsor, Call for Speakers and
-         News & Press are footer-only. -->
+    {% comment %} Sponsor-search mode for LSTE 2027 (client brief, 2026-12-07), same
+         approach as the July 2026 sponsor phase: "Become a sponsor" is back
+         in the main nav, Call for Speakers joins More. Layout unchanged from
+         the 2026-10-09 registration-focused header: logo left, links and
+         ticket button on the far right (margin-left:auto on .main-nav, see
+         components.css). Sponsors and News & Press stay footer-only. {% endcomment %}
     <nav class="main-nav" aria-label="Primary">
       <ul class="main-nav-list">
         <li><a class="main-nav-link" href="../../schedule/index.html">Programme</a></li>
         <li><a class="main-nav-link" href="../../speakers/index.html">Speakers</a></li>
         <li><a class="main-nav-link" href="../../venue/index.html">Venue</a></li>
+        <li><a class="main-nav-link" href="../../become-a-sponsor/index.html">Become a sponsor</a></li>
         <li class="main-nav-item--dropdown">
           <button type="button" class="main-nav-link main-nav-link--dropdown" id="nav-more-trigger" aria-expanded="false" aria-haspopup="true" aria-controls="nav-more-menu">More <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></button>
           <ul class="main-nav-dropdown" id="nav-more-menu" aria-labelledby="nav-more-trigger" hidden>
             <li><a href="../../about/index.html">About LSTE</a></li>
             <li><a href="../../previous-editions/index.html">Previous Editions</a></li>
             <li><a href="../../gallery/index.html">Gallery</a></li>
+            <li><a href="../../call-for-speakers/index.html">Call for Speakers</a></li>
             <li><a href="../../contact/index.html">Contact</a></li>
           </ul>
         </li>
@@ -92,13 +94,15 @@
   </div>
 </header>
 
-<!-- Mobile menu (client brief, 2026-10-09): Programme, Speakers, Venue and
-     the ticket button only; every other page is in the footer. -->
-<div class="mobile-nav-panel" id="mobile-nav-panel">
+{% comment %} Mobile menu (client brief, 2026-10-09; sponsor-search mode 2026-12-07):
+     Programme, Speakers, Venue, Become a sponsor and the ticket button;
+     every other page is in the footer. {% endcomment %}
+<div class="mobile-nav-panel" id="mobile-nav-panel" lang="en">
   <ul class="mobile-nav-list">
     <li><a href="../../schedule/index.html">Programme</a></li>
     <li><a href="../../speakers/index.html">Speakers</a></li>
     <li><a href="../../venue/index.html">Venue</a></li>
+    <li><a href="../../become-a-sponsor/index.html">Become a sponsor</a></li>
     <li><a class="btn btn--primary btn--block" href="../../register/index.html">Get your free ticket</a></li>
   </ul>
 </div>
@@ -107,14 +111,14 @@
 
 <main id="main">
 
-  <!-- Added 2026-12-01 (post-event switch). Same structure as the 2025 page.
+  {% comment %} Added 2026-12-01 (post-event switch). Same structure as the 2025 page.
        Facts only: 460 registrations is the client's figure (never present it
        as a headcount); speakers, sessions and times come from SESSIONS in
        src/js/main.js as the programme was published; sponsors and partners
        are the homepage's 2026 #sponsors block. Counts: 7 keynotes, 6
        workshops, 9 sponsors + 10 partners = 19. Photos: Silicon Luxembourg,
        except the OpenText and LNDS booth shots (Q-Leap). No interviews or
-       press section yet: the 2026 interviews aren't published. -->
+       press section yet: the 2026 interviews aren't published. {% endcomment %}
 
   <section class="page-hero">
     <div class="container">
@@ -158,9 +162,9 @@
         <span class="eyebrow eyebrow--cyan">Sponsors &amp; partners</span>
         <h2>The sponsors and partners of LSTE 2026</h2>
       </div>
-      <!-- Same tiers and logos as the homepage's 2026 #sponsors block, no
+      {% comment %} Same tiers and logos as the homepage's 2026 #sponsors block, no
            data-pitch (this page has no #sponsor-modal). Thales is credited
-           as "Thales" only, per the sponsor's communication guidance. -->
+           as "Thales" only, per the sponsor's communication guidance. {% endcomment %}
       <div class="reveal" style="margin-bottom:var(--space-8);">
         <h3 class="sponsor-tier-heading sponsor-tier-heading--platinum">Platinum sponsors</h3>
         <div class="sponsor-strip sponsor-strip--main">
@@ -362,7 +366,7 @@
       </div>
       <div class="grid grid--2">
         <div>
-          <h3 style="margin-bottom:var(--space-4);">Auditorium &mdash; Keynotes</h3>
+          <h3 style="margin-bottom:var(--space-4);">Auditorium: Keynotes</h3>
           <div class="timeline reveal">
             <div class="timeline__item">
               <span class="timeline__time">13:30</span>
@@ -459,7 +463,7 @@
               <span class="timeline__time">13:45&ndash;14:25</span>
               <span class="timeline__marker"><span class="timeline__dot" aria-hidden="true"></span></span>
               <div class="timeline__content">
-                <p class="timeline__title">AI &amp; Performance Testing &mdash; How to Run an End-to-End Performance Testing Campaign in Natural Language with Your Favorite LLM and OctoPerf. From Scripting to Analysis.</p>
+                <p class="timeline__title">AI &amp; Performance Testing: How to Run an End-to-End Performance Testing Campaign in Natural Language with Your Favorite LLM and OctoPerf. From Scripting to Analysis.</p>
                 <span class="timeline__speaker">Ouamar Nedil, Support and Performance Engineering Director at OctoPerf</span>
               </div>
             </div>
@@ -537,7 +541,7 @@
 </main>
 
 <!--FOOTER_START-->
-<footer class="site-footer">
+<footer class="site-footer" lang="en">
   <div class="container">
     <div class="footer-grid">
       <div class="footer-brand">

@@ -24,7 +24,7 @@ redirect_from:
 <link rel="preload" href="../assets/fonts/space-grotesk-variable.woff2?v=a0d054c4" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/hanken-grotesk-variable.woff2?v=e9201edd" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/jetbrains-mono-500.woff2?v=615a7673" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/css/styles.css?v=6afbec5f">
+<link rel="stylesheet" href="../assets/css/styles.css?v=f0fe2e76">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -50,30 +50,32 @@ redirect_from:
 <!--NAV_START-->
 <noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
 <a class="skip-link" href="#main">Skip to content</a>
-<header class="site-header" id="site-header">
+<header class="site-header" id="site-header" lang="en">
   <div class="container">
     <a class="site-logo" href="../index.html" aria-label="LSTE home">
       <img src="../assets/img/lste-logo-white.svg?v=cf8d3ff3" alt="LSTE, Luxembourg Software Testing Event" width="128" height="32" loading="eager" fetchpriority="high">
       <span class="site-logo__tag">25 Nov 2027</span>
     </a>
 
-    <!-- Registration-focused header (client brief, 2026-10-09): logo on the
-         left, then free space, then Programme / Speakers / Venue / More and
-         the ticket button on the far right (margin-left:auto on .main-nav,
-         see components.css). More holds About, Previous Editions, Gallery
-         and Contact only. Sponsors, Become a Sponsor, Call for Speakers and
-         News & Press are footer-only. -->
+    {% comment %} Sponsor-search mode for LSTE 2027 (client brief, 2026-12-07), same
+         approach as the July 2026 sponsor phase: "Become a sponsor" is back
+         in the main nav, Call for Speakers joins More. Layout unchanged from
+         the 2026-10-09 registration-focused header: logo left, links and
+         ticket button on the far right (margin-left:auto on .main-nav, see
+         components.css). Sponsors and News & Press stay footer-only. {% endcomment %}
     <nav class="main-nav" aria-label="Primary">
       <ul class="main-nav-list">
         <li><a class="main-nav-link" href="../schedule/index.html">Programme</a></li>
         <li><a class="main-nav-link" href="../speakers/index.html">Speakers</a></li>
         <li><a class="main-nav-link" href="../venue/index.html">Venue</a></li>
+        <li><a class="main-nav-link" href="../become-a-sponsor/index.html">Become a sponsor</a></li>
         <li class="main-nav-item--dropdown">
           <button type="button" class="main-nav-link main-nav-link--dropdown" id="nav-more-trigger" aria-expanded="false" aria-haspopup="true" aria-controls="nav-more-menu">More <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></button>
           <ul class="main-nav-dropdown" id="nav-more-menu" aria-labelledby="nav-more-trigger" hidden>
             <li><a href="../about/index.html">About LSTE</a></li>
             <li><a href="../previous-editions/index.html">Previous Editions</a></li>
             <li><a href="../gallery/index.html">Gallery</a></li>
+            <li><a href="../call-for-speakers/index.html">Call for Speakers</a></li>
             <li><a href="../contact/index.html">Contact</a></li>
           </ul>
         </li>
@@ -89,13 +91,15 @@ redirect_from:
   </div>
 </header>
 
-<!-- Mobile menu (client brief, 2026-10-09): Programme, Speakers, Venue and
-     the ticket button only; every other page is in the footer. -->
-<div class="mobile-nav-panel" id="mobile-nav-panel">
+{% comment %} Mobile menu (client brief, 2026-10-09; sponsor-search mode 2026-12-07):
+     Programme, Speakers, Venue, Become a sponsor and the ticket button;
+     every other page is in the footer. {% endcomment %}
+<div class="mobile-nav-panel" id="mobile-nav-panel" lang="en">
   <ul class="mobile-nav-list">
     <li><a href="../schedule/index.html">Programme</a></li>
     <li><a href="../speakers/index.html">Speakers</a></li>
     <li><a href="../venue/index.html">Venue</a></li>
+    <li><a href="../become-a-sponsor/index.html">Become a sponsor</a></li>
     <li><a class="btn btn--primary btn--block" href="../register/index.html">Get your free ticket</a></li>
   </ul>
 </div>
@@ -113,17 +117,17 @@ redirect_from:
     </div>
   </section>
 
-  <!-- lste.lu/ressources/ is scoped to sponsor assets only (logo files,
+  {% comment %} lste.lu/ressources/ is scoped to sponsor assets only (logo files,
        social graphics, event background) — not a general press kit or
        a sponsorship pitch, which live on their own pages. Only the
        assets we actually have real files for are listed as downloads;
-       nothing linked here is a placeholder. -->
+       nothing linked here is a placeholder. {% endcomment %}
   <section id="media" class="section" aria-labelledby="media-heading">
     <div class="container">
       <div class="section-head section-head--left reveal">
         <span class="eyebrow eyebrow--violet">Available resources</span>
         <h2 id="media-heading">Logos, guidelines and email banner.</h2>
-        <p>Need something else — the event poster, a background file, another format? Email <a href="mailto:hello@lste.lu">hello@lste.lu</a> and we'll send it over.</p>
+        <p>Need something else, such as the event poster, a background file or another format? Email <a href="mailto:hello@lste.lu">hello@lste.lu</a> and we'll send it over.</p>
       </div>
       <div class="grid grid--3 reveal">
         <div class="card resource-card">
@@ -156,8 +160,8 @@ redirect_from:
             <a class="btn btn--outline btn--sm" href="../assets/img/lste-logo-white.svg?v=cf8d3ff3" download>Download SVG <i class="fa-solid fa-download" aria-hidden="true"></i></a>
           </div>
         </div>
-        <!-- Email banner (2026-10-07): the pre-event banner used in our
-             emails, 600×120 for the email body and 1200×240 for retina. -->
+        {% comment %} Email banner (2026-10-07): the pre-event banner used in our
+             emails, 600×120 for the email body and 1200×240 for retina. {% endcomment %}
         <div class="card resource-card">
           <div class="resource-card__preview resource-card__preview--dark">
             <img src="../assets/img/kit-email-banner-600.webp" width="600" height="120" loading="lazy" alt="LSTE 2026 email banner: 26 Nov 2026, one day, Luxembourg's entire QA community, free ticket" decoding="async">
@@ -177,10 +181,10 @@ redirect_from:
   </section>
 
 
-  <!-- LinkedIn kit (2026-10-07): the event visual (dark background, lime
+  {% comment %} LinkedIn kit (2026-10-07): the event visual (dark background, lime
        date, purple glow, as in the email banner) at LinkedIn's sizes, plus
        the logo as a square profile picture. Rendered from the site's own
-       fonts and logo SVGs; the ZIP holds all seven files. -->
+       fonts and logo SVGs; the ZIP holds all seven files. {% endcomment %}
   <section id="linkedin-kit" class="section section--alt" aria-labelledby="linkedin-kit-heading">
     <div class="container">
       <div class="section-head section-head--left reveal">
@@ -265,7 +269,7 @@ redirect_from:
 </main>
 
 <!--FOOTER_START-->
-<footer class="site-footer">
+<footer class="site-footer" lang="en">
   <div class="container">
     <div class="footer-grid">
       <div class="footer-brand">

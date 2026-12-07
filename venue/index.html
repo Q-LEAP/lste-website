@@ -8,7 +8,7 @@ redirect_from:
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Venue: LSTE 2027 at Hôtel Parc Belle-Vue, Luxembourg City</title>
-<meta name="description" content="LSTE 2027 takes place on 25 November 2027 at the Conference Center of Hôtel Parc Belle-Vue, 5 Avenue Marie-Thérèse, Luxembourg City. Find address, transport, and parking details for visitors.">
+<meta name="description" content="LSTE 2027, 25 November 2027: Conference Center of Hôtel Parc Belle-Vue, 5 Avenue Marie-Thérèse, Luxembourg City. Address, public transport and parking.">
 <link rel="canonical" href="https://www.lste.lu/venue/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Venue: LSTE 2027">
@@ -23,7 +23,7 @@ redirect_from:
 <link rel="preload" href="../assets/fonts/space-grotesk-variable.woff2?v=a0d054c4" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/hanken-grotesk-variable.woff2?v=e9201edd" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/jetbrains-mono-500.woff2?v=615a7673" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/css/styles.css?v=6afbec5f">
+<link rel="stylesheet" href="../assets/css/styles.css?v=f0fe2e76">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -57,30 +57,32 @@ redirect_from:
 <!--NAV_START-->
 <noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
 <a class="skip-link" href="#main">Skip to content</a>
-<header class="site-header" id="site-header">
+<header class="site-header" id="site-header" lang="en">
   <div class="container">
     <a class="site-logo" href="../index.html" aria-label="LSTE home">
       <img src="../assets/img/lste-logo-white.svg?v=cf8d3ff3" alt="LSTE, Luxembourg Software Testing Event" width="128" height="32" loading="eager" fetchpriority="high">
       <span class="site-logo__tag">25 Nov 2027</span>
     </a>
 
-    <!-- Registration-focused header (client brief, 2026-10-09): logo on the
-         left, then free space, then Programme / Speakers / Venue / More and
-         the ticket button on the far right (margin-left:auto on .main-nav,
-         see components.css). More holds About, Previous Editions, Gallery
-         and Contact only. Sponsors, Become a Sponsor, Call for Speakers and
-         News & Press are footer-only. -->
+    {% comment %} Sponsor-search mode for LSTE 2027 (client brief, 2026-12-07), same
+         approach as the July 2026 sponsor phase: "Become a sponsor" is back
+         in the main nav, Call for Speakers joins More. Layout unchanged from
+         the 2026-10-09 registration-focused header: logo left, links and
+         ticket button on the far right (margin-left:auto on .main-nav, see
+         components.css). Sponsors and News & Press stay footer-only. {% endcomment %}
     <nav class="main-nav" aria-label="Primary">
       <ul class="main-nav-list">
         <li><a class="main-nav-link" href="../schedule/index.html">Programme</a></li>
         <li><a class="main-nav-link" href="../speakers/index.html">Speakers</a></li>
         <li><a class="main-nav-link" aria-current="page" href="../venue/index.html">Venue</a></li>
+        <li><a class="main-nav-link" href="../become-a-sponsor/index.html">Become a sponsor</a></li>
         <li class="main-nav-item--dropdown">
           <button type="button" class="main-nav-link main-nav-link--dropdown" id="nav-more-trigger" aria-expanded="false" aria-haspopup="true" aria-controls="nav-more-menu">More <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></button>
           <ul class="main-nav-dropdown" id="nav-more-menu" aria-labelledby="nav-more-trigger" hidden>
             <li><a href="../about/index.html">About LSTE</a></li>
             <li><a href="../previous-editions/index.html">Previous Editions</a></li>
             <li><a href="../gallery/index.html">Gallery</a></li>
+            <li><a href="../call-for-speakers/index.html">Call for Speakers</a></li>
             <li><a href="../contact/index.html">Contact</a></li>
           </ul>
         </li>
@@ -96,13 +98,15 @@ redirect_from:
   </div>
 </header>
 
-<!-- Mobile menu (client brief, 2026-10-09): Programme, Speakers, Venue and
-     the ticket button only; every other page is in the footer. -->
-<div class="mobile-nav-panel" id="mobile-nav-panel">
+{% comment %} Mobile menu (client brief, 2026-10-09; sponsor-search mode 2026-12-07):
+     Programme, Speakers, Venue, Become a sponsor and the ticket button;
+     every other page is in the footer. {% endcomment %}
+<div class="mobile-nav-panel" id="mobile-nav-panel" lang="en">
   <ul class="mobile-nav-list">
     <li><a href="../schedule/index.html">Programme</a></li>
     <li><a href="../speakers/index.html">Speakers</a></li>
     <li><a href="../venue/index.html">Venue</a></li>
+    <li><a href="../become-a-sponsor/index.html">Become a sponsor</a></li>
     <li><a class="btn btn--primary btn--block" href="../register/index.html">Get your free ticket</a></li>
   </ul>
 </div>
@@ -111,7 +115,7 @@ redirect_from:
 
 <main id="main">
 
-  <!-- Venue hero (2026-10-07, client directive): this page is the one
+  {% comment %} Venue hero (2026-10-07, client directive): this page is the one
        exception to the shared single-column .page-hero. On the day of the
        event people open it on their phone, so the hero itself carries the
        address, date and time, accessibility and the two actions they need,
@@ -119,7 +123,7 @@ redirect_from:
        mobile). The map moved into "Getting there". The four-figure strip
        that followed the hero was removed on 2026-10-07 (client): its facts
        already sit in the hero and the Getting there cards. There is NO
-       parking at the hotel (client, 2026-10-06). -->
+       parking at the hotel (client, 2026-10-06). {% endcomment %}
   <section class="page-hero page-hero--venue">
     <div class="container venue-hero">
       <div class="venue-hero__text">
@@ -149,7 +153,7 @@ redirect_from:
     </div>
   </section>
 
-  <!-- Getting there (2026-09-30): three compact blocks side by side
+  {% comment %} Getting there (2026-09-30): three compact blocks side by side
        instead of the old traveller-profile tabs, so every option is
        readable at a glance with nothing to click. Same sourced facts as
        before (Amélie/Hamilius stops, bus 16/29 and the airport tram, free
@@ -157,7 +161,7 @@ redirect_from:
        airport answer lives in the third block now.
        Parking (2026-10-06): the hotel's own parking is NOT available to
        attendees; the client confirmed the two options are Parkolux
-       Monterey and P+R Bouillon with bus 15 to the Rheinsheim stop. -->
+       Monterey and P+R Bouillon with bus 15 to the Rheinsheim stop. {% endcomment %}
   <section class="section section--alt" id="getting-there" aria-labelledby="transport-heading" style="scroll-margin-top:var(--header-h);">
     <div class="container">
       <div class="section-head section-head--left reveal">
@@ -213,11 +217,11 @@ redirect_from:
       <div class="section-head section-head--left reveal">
         <h2 id="hotels-heading">Where to stay</h2>
       </div>
-      <!-- 2026-09-30: three equal cards, same image height, same amount of
+      {% comment %} 2026-09-30: three equal cards, same image height, same amount of
            copy, CTA pinned to the bottom. Parc Belle-Vue is set apart only
            by its badges, which sit on the photo so the text below still
            lines up across the three cards. Client-supplied photos; hotel
-           links checked on 2026-09-30. -->
+           links checked on 2026-09-30. {% endcomment %}
       <div class="hotel-grid reveal">
         <article class="card hotel-card hotel-card--photo">
           <div class="hotel-card__media">
@@ -269,10 +273,10 @@ redirect_from:
     </div>
   </section>
 
-  <!-- Inside the venue (2026-09-30): moved below the hotels so the photos
+  {% comment %} Inside the venue (2026-09-30): moved below the hotels so the photos
        support the practical information instead of competing with it.
        Three equal tiles, one modest height; client-supplied photos. The
-       Wi-Fi line comes from the old venue FAQ. -->
+       Wi-Fi line comes from the old venue FAQ. {% endcomment %}
   <section class="section section--alt" aria-labelledby="inside-heading">
     <div class="container">
       <div class="section-head section-head--left reveal">
@@ -308,14 +312,14 @@ redirect_from:
     </div>
   </section>
 
-  <!-- No closing registration CTA on this page (client request,
+  {% comment %} No closing registration CTA on this page (client request,
        2026-10-07). The TICKETS_CTA markers were removed with it so
-       scripts/inject-partials.mjs doesn't put it back. -->
+       scripts/inject-partials.mjs doesn't put it back. {% endcomment %}
 
 </main>
 
 <!--FOOTER_START-->
-<footer class="site-footer">
+<footer class="site-footer" lang="en">
   <div class="container">
     <div class="footer-grid">
       <div class="footer-brand">

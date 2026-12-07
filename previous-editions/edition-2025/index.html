@@ -72,7 +72,7 @@ redirect_from:
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>LSTE 2025: 400+ registrations, 60+ organisations</title>
-  <meta name="description" content="LSTE 2025 in figures, faces and themes: 400+ registrations, nearly 300 participants over the day and 60+ organisations on 27 November 2025 in Luxembourg City. Audience, speakers, programme, sponsors and partners.">
+  <meta name="description" content="LSTE 2025, the 7th Luxembourg Software Testing Event, on 27 November 2025 in Luxembourg City: 400+ registrations, nearly 300 participants, 60+ organisations.">
   <link rel="canonical" href="https://www.lste.lu/previous-editions/edition-2025/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="LSTE 2025: 400+ registrations, 60+ organisations">
@@ -87,7 +87,7 @@ redirect_from:
   <link rel="preload" href="../../assets/fonts/space-grotesk-variable.woff2?v=a0d054c4" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../assets/fonts/hanken-grotesk-variable.woff2?v=e9201edd" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../assets/fonts/jetbrains-mono-500.woff2?v=615a7673" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../assets/css/styles.css?v=6afbec5f">
+<link rel="stylesheet" href="../../assets/css/styles.css?v=f0fe2e76">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -119,30 +119,32 @@ redirect_from:
 <!--NAV_START-->
 <noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
 <a class="skip-link" href="#main">Skip to content</a>
-<header class="site-header" id="site-header">
+<header class="site-header" id="site-header" lang="en">
   <div class="container">
     <a class="site-logo" href="../../index.html" aria-label="LSTE home">
       <img src="../../assets/img/lste-logo-white.svg?v=cf8d3ff3" alt="LSTE, Luxembourg Software Testing Event" width="128" height="32" loading="eager" fetchpriority="high">
       <span class="site-logo__tag">25 Nov 2027</span>
     </a>
 
-    <!-- Registration-focused header (client brief, 2026-10-09): logo on the
-         left, then free space, then Programme / Speakers / Venue / More and
-         the ticket button on the far right (margin-left:auto on .main-nav,
-         see components.css). More holds About, Previous Editions, Gallery
-         and Contact only. Sponsors, Become a Sponsor, Call for Speakers and
-         News & Press are footer-only. -->
+    {% comment %} Sponsor-search mode for LSTE 2027 (client brief, 2026-12-07), same
+         approach as the July 2026 sponsor phase: "Become a sponsor" is back
+         in the main nav, Call for Speakers joins More. Layout unchanged from
+         the 2026-10-09 registration-focused header: logo left, links and
+         ticket button on the far right (margin-left:auto on .main-nav, see
+         components.css). Sponsors and News & Press stay footer-only. {% endcomment %}
     <nav class="main-nav" aria-label="Primary">
       <ul class="main-nav-list">
         <li><a class="main-nav-link" href="../../schedule/index.html">Programme</a></li>
         <li><a class="main-nav-link" href="../../speakers/index.html">Speakers</a></li>
         <li><a class="main-nav-link" href="../../venue/index.html">Venue</a></li>
+        <li><a class="main-nav-link" href="../../become-a-sponsor/index.html">Become a sponsor</a></li>
         <li class="main-nav-item--dropdown">
           <button type="button" class="main-nav-link main-nav-link--dropdown" id="nav-more-trigger" aria-expanded="false" aria-haspopup="true" aria-controls="nav-more-menu">More <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></button>
           <ul class="main-nav-dropdown" id="nav-more-menu" aria-labelledby="nav-more-trigger" hidden>
             <li><a href="../../about/index.html">About LSTE</a></li>
             <li><a href="../../previous-editions/index.html">Previous Editions</a></li>
             <li><a href="../../gallery/index.html">Gallery</a></li>
+            <li><a href="../../call-for-speakers/index.html">Call for Speakers</a></li>
             <li><a href="../../contact/index.html">Contact</a></li>
           </ul>
         </li>
@@ -158,13 +160,15 @@ redirect_from:
   </div>
 </header>
 
-<!-- Mobile menu (client brief, 2026-10-09): Programme, Speakers, Venue and
-     the ticket button only; every other page is in the footer. -->
-<div class="mobile-nav-panel" id="mobile-nav-panel">
+{% comment %} Mobile menu (client brief, 2026-10-09; sponsor-search mode 2026-12-07):
+     Programme, Speakers, Venue, Become a sponsor and the ticket button;
+     every other page is in the footer. {% endcomment %}
+<div class="mobile-nav-panel" id="mobile-nav-panel" lang="en">
   <ul class="mobile-nav-list">
     <li><a href="../../schedule/index.html">Programme</a></li>
     <li><a href="../../speakers/index.html">Speakers</a></li>
     <li><a href="../../venue/index.html">Venue</a></li>
+    <li><a href="../../become-a-sponsor/index.html">Become a sponsor</a></li>
     <li><a class="btn btn--primary btn--block" href="../../register/index.html">Get your free ticket</a></li>
   </ul>
 </div>
@@ -173,7 +177,7 @@ redirect_from:
 
 <main id="main">
 
-  <!-- Rewritten 2026-09-29 as a "proof of value" page for decision-makers
+  {% comment %} Rewritten 2026-09-29 as a "proof of value" page for decision-makers
        (VP, CIO, CTO, budget holders) who get the link internally: scale,
        audience, organisations, seniority and value come first.
        Reordered 2026-09-30 (client brief, content unchanged): scale,
@@ -189,7 +193,7 @@ redirect_from:
        2026-09-30 (client brief): 400+ is registrations, nearly 300 is the
        people who attended at some point in the day; never present the 400
        as a physical headcount, and never call the audience "100% QA" — it
-       spans testing, quality, digital transformation and delivery roles. -->
+       spans testing, quality, digital transformation and delivery roles. {% endcomment %}
 
   <section class="page-hero">
     <div class="container">
@@ -218,7 +222,7 @@ redirect_from:
     </div>
   </section>
 
-  <!-- Key numbers — from the client's LSTE 2026 sponsor brochure. -->
+  {% comment %} Key numbers — from the client's LSTE 2026 sponsor brochure. {% endcomment %}
   <section class="stats-row" id="highlights" aria-label="LSTE 2025 in numbers">
     <div class="container stats-row__grid reveal">
       <div class="stats-row__item"><div class="stats-row__value">400<span style="color:var(--color-lime);">+</span></div><div class="stats-row__label">Registrations</div></div>
@@ -229,10 +233,10 @@ redirect_from:
     <div class="container"><p class="edition-stats__note reveal">+40% registrations vs 2024 &middot; Building Luxembourg&rsquo;s software testing community since 2014</p></div>
   </section>
 
-  <!-- Audience, redesigned 2026-09-30 (client brief): five light groups,
+  {% comment %} Audience, redesigned 2026-09-30 (client brief): five light groups,
        colour-coded with the site palette on a thin top edge, the category
        name the only bold text; industries as one quiet dotted line. Same
-       information as before, grouped and worded as the client supplied. -->
+       information as before, grouped and worded as the client supplied. {% endcomment %}
   <section class="section" aria-labelledby="audience-heading">
     <div class="container">
       <div class="section-head section-head--left reveal">
@@ -260,7 +264,7 @@ redirect_from:
         <span class="eyebrow eyebrow--cyan">Sponsors &amp; partners</span>
         <h2>The sponsors and partners of LSTE 2025</h2>
       </div>
-      <!-- Sponsor and partner names were shown here as .edition-tag text
+      {% comment %} Sponsor and partner names were shown here as .edition-tag text
            pills; on 2026-09-29, at the client's request, they were replaced by
            the companies' logos, reusing the homepage's .sponsor-strip tiles
            (home.css, unscoped, so it applies here too; no data-pitch, since
@@ -271,11 +275,11 @@ redirect_from:
            The tile background stays #fff in dark mode (theme.css), hence the
            fixed dark text colour. A tile with no href has no confirmed
            official URL yet. Thales is credited as "Thales" only, per the
-           sponsor's communication guidance (see the homepage). -->
-      <!-- Sponsor hierarchy of the 2025 edition, kept on purpose (client,
+           sponsor's communication guidance (see the homepage). {% endcomment %}
+      {% comment %} Sponsor hierarchy of the 2025 edition, kept on purpose (client,
            2026-09-29): the four main sponsors (Q-Leap, Sogeti, Deloitte,
            NSI) in the largest tiles, then the other sponsors, then the
-           partners in smaller tiles — never all logos at one size. -->
+           partners in smaller tiles — never all logos at one size. {% endcomment %}
       <div class="reveal" style="margin-bottom:var(--space-8);">
         <h3 class="sponsor-tier-heading sponsor-tier-heading--platinum">Main sponsors</h3>
         <div class="sponsor-strip sponsor-strip--main">
@@ -311,10 +315,10 @@ redirect_from:
     </div>
   </section>
 
-  <!-- The "Organisations represented at LSTE 2025" logo wall was removed
+  {% comment %} The "Organisations represented at LSTE 2025" logo wall was removed
        here on 2026-09-30 at the client's request; the sponsors and
        partners keep their own logos, just above. Section backgrounds below
-       were re-alternated so no two plain sections touch. -->
+       were re-alternated so no two plain sections touch. {% endcomment %}
   <section class="section" aria-labelledby="people-heading">
     <div class="container">
       <div class="split-media reveal" style="margin-bottom:var(--space-8);align-items:start;">
@@ -412,10 +416,10 @@ redirect_from:
     </div>
   </section>
 
-  <!-- Curated interviews (2026-09-30): four at most, one topic each. Thumbnails
+  {% comment %} Curated interviews (2026-09-30): four at most, one topic each. Thumbnails
        are the posts' own og:image (LinkedIn CDN, play button baked in), read
        from linkedin.com/embed/feed/update/urn:li:activity:ID as described on
-       /linkedin/. Cards open the post on LinkedIn in a new tab. -->
+       /linkedin/. Cards open the post on LinkedIn in a new tab. {% endcomment %}
   <section class="section" aria-labelledby="videos-heading">
     <div class="container">
       <div class="section-head section-head--left reveal">
@@ -445,9 +449,9 @@ redirect_from:
     </div>
   </section>
 
-  <!-- Press & media coverage (2026-09-30): published pieces only, linked
+  {% comment %} Press & media coverage (2026-09-30): published pieces only, linked
        out, never reproduced. Silicon Luxembourg = editorial coverage;
-       ITnation = event listing / media coverage. -->
+       ITnation = event listing / media coverage. {% endcomment %}
   <section class="section section--alt" aria-labelledby="press-heading">
     <div class="container">
       <div class="section-head section-head--left reveal">
@@ -546,7 +550,7 @@ redirect_from:
       </div>
       <div class="grid grid--2">
         <div>
-          <h3 style="margin-bottom:var(--space-4);">Conference Room &mdash; Keynotes</h3>
+          <h3 style="margin-bottom:var(--space-4);">Conference Room: Keynotes</h3>
           <div class="timeline reveal">
             <div class="timeline__item">
               <span class="timeline__time">13:30</span>
@@ -561,7 +565,7 @@ redirect_from:
               <span class="timeline__marker"><span class="timeline__dot" aria-hidden="true"></span></span>
               <div class="timeline__content">
                 <p class="timeline__title">Internal Mobile Device Farms: Design, Deployment &amp; Long-Term Maintenance in CI</p>
-                <span class="timeline__speaker">Phu X. Mai, Quality Assurance Manager, &amp; Mario Willems, Technical Lead for SecuChat &mdash; jemmic</span>
+                <span class="timeline__speaker">Phu X. Mai, Quality Assurance Manager, &amp; Mario Willems, Technical Lead for SecuChat, jemmic</span>
               </div>
             </div>
             <div class="timeline__item">
@@ -598,14 +602,14 @@ redirect_from:
               <span class="timeline__marker"><span class="timeline__dot" aria-hidden="true"></span></span>
               <div class="timeline__content">
                 <p class="timeline__title">How Synthetic Data Is Changing the Testing Game</p>
-                <span class="timeline__speaker">Bruno Pacheco, Principal Solution Architect, &amp; Silvia Martina, Senior Data Engineer &mdash; LNDS (Luxembourg National Data Service)</span>
+                <span class="timeline__speaker">Bruno Pacheco, Principal Solution Architect, &amp; Silvia Martina, Senior Data Engineer, LNDS (Luxembourg National Data Service)</span>
               </div>
             </div>
             <div class="timeline__item">
               <span class="timeline__time">16:30&ndash;17:10</span>
               <span class="timeline__marker"><span class="timeline__dot" aria-hidden="true"></span></span>
               <div class="timeline__content">
-                <p class="timeline__title">Round Table &mdash; Data Quality: The Unseen Foundation of Reliable AI</p>
+                <p class="timeline__title">Round Table: Data Quality: The Unseen Foundation of Reliable AI</p>
                 <span class="timeline__speaker">With Julien Ehrhart, Liubomyr Bregman, Philippe Valoggia &amp; Cristiano Cunha. Moderated by Avanti Sharma</span>
               </div>
             </div>
@@ -618,7 +622,7 @@ redirect_from:
               <span class="timeline__time">17:40&ndash;18:10</span>
               <span class="timeline__marker"><span class="timeline__dot" aria-hidden="true"></span></span>
               <div class="timeline__content">
-                <p class="timeline__title">Testing AI Components at Production Scale &mdash; A Real-World Case Study</p>
+                <p class="timeline__title">Testing AI Components at Production Scale: A Real-World Case Study</p>
                 <span class="timeline__speaker">Liubomyr Bregman, Senior Manager, AI &amp; Data at Deloitte Luxembourg</span>
               </div>
             </div>
@@ -641,7 +645,7 @@ redirect_from:
           </div>
         </div>
         <div>
-          <h3 style="margin-bottom:var(--space-4);">Demo Room &mdash; Demos &amp; Workshops</h3>
+          <h3 style="margin-bottom:var(--space-4);">Demo Room: Demos &amp; Workshops</h3>
           <div class="timeline reveal">
             <div class="timeline__item timeline__item--demo">
               <span class="timeline__time">14:15&ndash;15:00</span>
@@ -680,7 +684,7 @@ redirect_from:
               <span class="timeline__marker"><span class="timeline__dot" aria-hidden="true"></span></span>
               <div class="timeline__content">
                 <p class="timeline__title">The Future of QA/Testing Is Now!</p>
-                <span class="timeline__speaker">Joost van Wendel de Joode, Alliance Director Benelux, &amp; Tessy Lantang de Groot, Sales Manager Belux &mdash; Tricentis</span>
+                <span class="timeline__speaker">Joost van Wendel de Joode, Alliance Director Benelux, &amp; Tessy Lantang de Groot, Sales Manager Belux, Tricentis</span>
               </div>
             </div>
             <div class="timeline__item timeline__item--demo">
@@ -711,7 +715,7 @@ redirect_from:
   </section>
 
 
-  <!-- Small next-step links instead of a closing CTA banner (2026-10-01). -->
+  {% comment %} Small next-step links instead of a closing CTA banner (2026-10-01). {% endcomment %}
   <nav class="edition-nav" aria-label="Editions">
     <div class="container edition-nav__inner">
       <a class="back-link" href="../../previous-editions/index.html"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> All previous editions</a>
@@ -721,7 +725,7 @@ redirect_from:
 </main>
 
 <!--FOOTER_START-->
-<footer class="site-footer">
+<footer class="site-footer" lang="en">
   <div class="container">
     <div class="footer-grid">
       <div class="footer-brand">

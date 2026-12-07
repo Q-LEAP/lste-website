@@ -1,3 +1,5 @@
+---
+---
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -96,7 +98,7 @@
       <span class="site-logo__tag">26 Nov 2026</span>
     </a>
 
-    <!-- Three-zone header (see the image-typ / "6a" reference in
+    {% comment %} Three-zone header (see the image-typ / "6a" reference in
          documentation/): logo + date on the left, nav links sitting right
          after them, and the ticket button alone on the far right
          (margin-right:auto on .main-nav pushes the actions to the edge, see
@@ -109,7 +111,7 @@
          gained real sponsors with pitches worth reaching; since 2026-08-24 it
          is no longer a page at all — the entry jumps to the homepage's
          #sponsors block (localize-paths turns "/#sponsors" into
-         "../index.html#sponsors" per page depth). -->
+         "../index.html#sponsors" per page depth). {% endcomment %}
     <nav class="main-nav" aria-label="Primary">
       <ul class="main-nav-list">
         <li><a class="main-nav-link" href="../../about/index.html">About</a></li>
@@ -137,9 +139,9 @@
   </div>
 </header>
 
-<!-- Mobile menu kept short at the client's request (2026-09-29): Become a
+{% comment %} Mobile menu kept short at the client's request (2026-09-29): Become a
      sponsor, Press and Call for Speakers are desktop-nav only; the footer
-     still links Become a Sponsor on every page. -->
+     still links Become a Sponsor on every page. {% endcomment %}
 <div class="mobile-nav-panel" id="mobile-nav-panel">
   <ul class="mobile-nav-list">
     <li><a href="../../about/index.html">About</a></li>

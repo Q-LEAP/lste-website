@@ -9,7 +9,7 @@ redirect_from:
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>LSTE 2027: Luxembourg Software Testing Event</title>
-<meta name="description" content="LSTE is Luxembourg's premier software testing and QA conference. Thank you for LSTE 2026 and its 460 registrations. The 9th edition takes place on 25 November 2027, free to attend.">
+<meta name="description" content="LSTE, the free software testing conference in Luxembourg City: 9th edition on 25 November 2027, 13:00-21:00, Hôtel Parc Belle-Vue. 460 registrations in 2026.">
 <link rel="canonical" href="https://www.lste.lu/">
 
 <meta property="og:type" content="website">
@@ -30,7 +30,7 @@ redirect_from:
 <link rel="preload" href="./assets/fonts/space-grotesk-variable.woff2?v=a0d054c4" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="./assets/fonts/hanken-grotesk-variable.woff2?v=e9201edd" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="./assets/fonts/jetbrains-mono-500.woff2?v=615a7673" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="./assets/css/styles.css?v=6afbec5f">
+<link rel="stylesheet" href="./assets/css/styles.css?v=f0fe2e76">
 
 <style>
   /* Homepage hero: full-bleed photo + directional gradient veil (the
@@ -55,7 +55,9 @@ redirect_from:
   "@context": "https://schema.org",
   "@type": "Event",
   "name": "Luxembourg Software Testing Event 2027 (LSTE, 9th Edition)",
-  "description": "The largest annual gathering of software testing and quality assurance professionals in Luxembourg.",
+  "description": "The 9th Luxembourg Software Testing Event: a free afternoon and evening conference on software testing and quality assurance in Luxembourg City, organised by Q-Leap.",
+  "image": ["https://www.lste.lu/assets/img/lste-2026-keynote-full-room-1200.jpg"],
+  "url": "https://www.lste.lu/",
   "startDate": "2027-11-25T13:00:00+01:00",
   "endDate": "2027-11-25T21:00:00+01:00",
   "eventStatus": "https://schema.org/EventScheduled",
@@ -75,10 +77,10 @@ redirect_from:
   "offers": { "@type": "Offer", "url": "https://q-leap.odoo.com/en_GB/event/lste2027-33/register", "price": "0", "priceCurrency": "EUR", "availability": "https://schema.org/InStock" }
 }
 </script>
-<!-- Organization + WebSite, linked by @id. `name` is the full brand and
+{% comment %} Organization + WebSite, linked by @id. `name` is the full brand and
      `alternateName` the acronym people actually search for ("lste"), which is
      what Google needs to keep resolving the query to this site and to label the
-     result "Luxembourg Software Testing Event" rather than guessing. -->
+     result "Luxembourg Software Testing Event" rather than guessing. {% endcomment %}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -110,30 +112,32 @@ redirect_from:
 <!--NAV_START-->
 <noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
 <a class="skip-link" href="#main">Skip to content</a>
-<header class="site-header" id="site-header">
+<header class="site-header" id="site-header" lang="en">
   <div class="container">
     <a class="site-logo" href="./index.html" aria-label="LSTE home">
       <img src="./assets/img/lste-logo-white.svg?v=cf8d3ff3" alt="LSTE, Luxembourg Software Testing Event" width="128" height="32" loading="eager" fetchpriority="high">
       <span class="site-logo__tag">25 Nov 2027</span>
     </a>
 
-    <!-- Registration-focused header (client brief, 2026-10-09): logo on the
-         left, then free space, then Programme / Speakers / Venue / More and
-         the ticket button on the far right (margin-left:auto on .main-nav,
-         see components.css). More holds About, Previous Editions, Gallery
-         and Contact only. Sponsors, Become a Sponsor, Call for Speakers and
-         News & Press are footer-only. -->
+    {% comment %} Sponsor-search mode for LSTE 2027 (client brief, 2026-12-07), same
+         approach as the July 2026 sponsor phase: "Become a sponsor" is back
+         in the main nav, Call for Speakers joins More. Layout unchanged from
+         the 2026-10-09 registration-focused header: logo left, links and
+         ticket button on the far right (margin-left:auto on .main-nav, see
+         components.css). Sponsors and News & Press stay footer-only. {% endcomment %}
     <nav class="main-nav" aria-label="Primary">
       <ul class="main-nav-list">
         <li><a class="main-nav-link" href="./schedule/index.html">Programme</a></li>
         <li><a class="main-nav-link" href="./speakers/index.html">Speakers</a></li>
         <li><a class="main-nav-link" href="./venue/index.html">Venue</a></li>
+        <li><a class="main-nav-link" href="./become-a-sponsor/index.html">Become a sponsor</a></li>
         <li class="main-nav-item--dropdown">
           <button type="button" class="main-nav-link main-nav-link--dropdown" id="nav-more-trigger" aria-expanded="false" aria-haspopup="true" aria-controls="nav-more-menu">More <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></button>
           <ul class="main-nav-dropdown" id="nav-more-menu" aria-labelledby="nav-more-trigger" hidden>
             <li><a href="./about/index.html">About LSTE</a></li>
             <li><a href="./previous-editions/index.html">Previous Editions</a></li>
             <li><a href="./gallery/index.html">Gallery</a></li>
+            <li><a href="./call-for-speakers/index.html">Call for Speakers</a></li>
             <li><a href="./contact/index.html">Contact</a></li>
           </ul>
         </li>
@@ -149,13 +153,15 @@ redirect_from:
   </div>
 </header>
 
-<!-- Mobile menu (client brief, 2026-10-09): Programme, Speakers, Venue and
-     the ticket button only; every other page is in the footer. -->
-<div class="mobile-nav-panel" id="mobile-nav-panel">
+{% comment %} Mobile menu (client brief, 2026-10-09; sponsor-search mode 2026-12-07):
+     Programme, Speakers, Venue, Become a sponsor and the ticket button;
+     every other page is in the footer. {% endcomment %}
+<div class="mobile-nav-panel" id="mobile-nav-panel" lang="en">
   <ul class="mobile-nav-list">
     <li><a href="./schedule/index.html">Programme</a></li>
     <li><a href="./speakers/index.html">Speakers</a></li>
     <li><a href="./venue/index.html">Venue</a></li>
+    <li><a href="./become-a-sponsor/index.html">Become a sponsor</a></li>
     <li><a class="btn btn--primary btn--block" href="./register/index.html">Get your free ticket</a></li>
   </ul>
 </div>
@@ -164,13 +170,13 @@ redirect_from:
 
 <main id="main">
 
-  <!-- Hero: full-bleed background photo (2025 edition) anchored to the
+  {% comment %} Hero: full-bleed background photo (2025 edition) anchored to the
        right, with a left-to-right dark gradient veil so the headline keeps
        full contrast on the left while the photo shows through on the right
        — the "6a · full-bleed + contraste typo" treatment. Static photo, no
        video. The directional veil + object-position overrides live in the
        page-scoped <style> in <head> (with a near-uniform dark fallback
-       under 768px so the copy stays legible once it spans full width). -->
+       under 768px so the copy stays legible once it spans full width). {% endcomment %}
   <section class="hero">
     <picture aria-hidden="true">
       <source type="image/avif" srcset="./assets/img/lste-2026-closing-crowd-hands-up-400.avif 400w, ./assets/img/lste-2026-closing-crowd-hands-up-800.avif 800w, ./assets/img/lste-2026-closing-crowd-hands-up-1200.avif 1200w, ./assets/img/lste-2026-closing-crowd-hands-up-1600.avif 1600w" sizes="100vw">
@@ -180,9 +186,9 @@ redirect_from:
     <div class="hero__veil" aria-hidden="true"></div>
     <div class="container hero__inner">
       <div class="hero__content">
-        <span class="hero__eyebrow eyebrow eyebrow--cyan reveal is-visible">Thank you for LSTE 2026</span>
+        <span class="hero__eyebrow eyebrow eyebrow--cyan reveal is-visible">LSTE 2027 &middot; Sponsorship open</span>
         <h1 class="reveal is-visible">Luxembourg<br><span class="hero__highlight">Software Testing</span> Event</h1>
-        <p class="hero__lead reveal is-visible">460 registrations for the 8th edition. See you in November 2027 for the 9th.</p>
+        <p class="hero__lead reveal is-visible">460 registrations for the 8th edition. The 9th is taking shape: partner with LSTE 2027 and meet Luxembourg&rsquo;s QA community.</p>
 
         <div class="hero__meta reveal is-visible">
           <span>25 November 2027, 13:00–21:00</span>
@@ -190,14 +196,14 @@ redirect_from:
         </div>
 
         <div class="hero__actions reveal is-visible">
-          <a class="btn btn--primary btn--lg" href="https://q-leap.odoo.com/en_GB/event/lste2027-33/register" target="_blank" rel="noopener">Get your free ticket <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
-          <a class="btn btn--outline btn--lg" href="./gallery/index.html">LSTE 2026 in pictures</a>
+          <a class="btn btn--primary btn--lg" href="./become-a-sponsor/index.html">Become a sponsor <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          <a class="btn btn--outline btn--lg" href="https://q-leap.odoo.com/en_GB/event/lste2027-33/register" target="_blank" rel="noopener">Get your free ticket</a>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Stats -->
+  {% comment %} Stats {% endcomment %}
   <section class="stats-row" aria-label="LSTE in numbers">
     <div class="container stats-row__grid reveal">
       <div class="stats-row__item"><div class="stats-row__value" style="color:var(--color-ink);">100<span style="color:var(--color-primary-light);">+</span></div><div class="stats-row__label">Organisations represented in 2026</div></div>
@@ -207,7 +213,7 @@ redirect_from:
     </div>
   </section>
 
-  <!-- Mission: text left, visual right — client feedback asked for this to
+  {% comment %} Mission: text left, visual right — client feedback asked for this to
        stop reading as a second wall of text right after the Hero. Visual is
        the ambient video duo (previously its own "atmosphere" section below,
        now merged in here instead of a static photo) — 2 short vertical
@@ -215,7 +221,7 @@ redirect_from:
        into view (initAmbientVideo in main.js). Native footage is portrait
        9:16, so it's shown as a pair of "story" tiles rather than
        force-cropped into a landscape hero — see documentation/README.md
-       for the source/compression note. -->
+       for the source/compression note. {% endcomment %}
   <section class="section section--alt" aria-labelledby="mission-heading">
     <div class="container">
       <div class="split-media reveal">
@@ -224,7 +230,7 @@ redirect_from:
           <h2 id="mission-heading">The meeting point for Luxembourg's QA community.</h2>
           <p>LSTE is Luxembourg's dedicated software testing event, bringing together testers, QA engineers, developers and technology leaders from Luxembourg, France, Belgium and Germany.</p>
           <p>Designed for practitioners, LSTE focuses on real-world experience, practical insights and direct conversations between software testing professionals.</p>
-          <p class="mission-callout">Not a general tech conference. One full day dedicated to software testing and quality.</p>
+          <p class="mission-callout">Not a general tech conference. One afternoon and evening dedicated to software testing and quality.</p>
           <p><a href="./about/index.html">Discover the LSTE story <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></p>
         </div>
         <div class="atmosphere-videos">
@@ -241,7 +247,7 @@ redirect_from:
     </div>
   </section>
 
-  <!-- Sponsors — the tier strips used to live on a standalone /sponsors/
+  {% comment %} Sponsors — the tier strips used to live on a standalone /sponsors/
        page, folded in here on 2026-08-24 so the sponsors sit on the page
        everyone actually lands on; the nav's "Sponsors" entry now points at
        #sponsors below and /sponsors/ is a redirect stub. This slot is where
@@ -255,24 +261,24 @@ redirect_from:
        page and rejected them (see documentation/README.md). The CTA that
        lived here is now the closing button of this block, and its "400+ from
        banking, insurance, telecom and the public sector" line is dropped —
-       "Why come" already makes that exact claim. -->
+       "Why come" already makes that exact claim. {% endcomment %}
   <section class="section" id="sponsors" aria-labelledby="sponsors-heading">
     <div class="container">
       <span class="eyebrow eyebrow--lime reveal">Who backs LSTE</span>
       <div class="split-media reveal" style="margin-bottom:var(--space-10);align-items:start;">
         <h2 id="sponsors-heading" style="margin:0;">Thank you to the organisations behind LSTE 2026.</h2>
-        <p class="text-muted" style="margin:0;">LSTE is free to attend thanks to organisations that believe in Luxembourg's testing community and invest in knowledge-sharing. Want your logo here in 2027?</p>
+        <p class="text-muted" style="margin:0;">LSTE is free to attend thanks to organisations that believe in Luxembourg's testing community and invest in knowledge-sharing. Sponsorship for LSTE 2027 is now open: your logo could be here next.</p>
       </div>
 
-      <!-- Logos of sponsors from past editions who haven't confirmed for 2026
+      {% comment %} Logos of sponsors from past editions who haven't confirmed for 2026
            are kept as unreferenced image assets in assets/img/, so they can be
-           re-added quickly once each one confirms. Don't delete those files. -->
+           re-added quickly once each one confirms. Don't delete those files. {% endcomment %}
 
-      <!-- Each tile carries the sponsor's own pitch in data-pitch, opened in
+      {% comment %} Each tile carries the sponsor's own pitch in data-pitch, opened in
            #sponsor-modal by initSponsorModal() in main.js ('||' splits
            paragraphs). The tile stays a real link to the sponsor's site, so
            it still works without JS — a sponsor with no data-pitch just
-           behaves as a plain link, no empty dialog. -->
+           behaves as a plain link, no empty dialog. {% endcomment %}
       <div class="reveal" style="margin-bottom:var(--space-8);">
         <h3 class="sponsor-tier-heading sponsor-tier-heading--platinum">Platinum sponsors</h3>
         <div class="sponsor-strip">
@@ -281,34 +287,34 @@ redirect_from:
           <a href="https://www.lnds.lu/" target="_blank" rel="noopener" aria-label="LNDS, Luxembourg National Data Service" data-sponsor="LNDS" data-tier="Platinum sponsor"><img src="./assets/img/lnds-logo-400.webp" width="100" height="124" loading="lazy" alt="LNDS, Luxembourg National Data Service" decoding="async"></a>
           <a href="https://fr.agilitest.com/" target="_blank" rel="noopener" aria-label="Agilitest" data-sponsor="Agilitest" data-tier="Platinum sponsor"><img src="./assets/img/agilitest-logo-400.webp" width="160" height="81" loading="lazy" alt="Agilitest" decoding="async"></a>
           <a href="https://www.getxray.app/" target="_blank" rel="noopener" aria-label="Xray" data-sponsor="Xray" data-tier="Platinum sponsor"><img src="./assets/img/xray-logo-400.webp" width="160" height="67" loading="lazy" alt="Xray" decoding="async"></a>
-          <!-- TestRail (by Sembi) next to Xray: the sponsor asked for either Xray + TestRail
+          {% comment %} TestRail (by Sembi) next to Xray: the sponsor asked for either Xray + TestRail
                or Sembi alone, and runs one workshop for each product (2026-11-09; replaces
-               the Sembi tile added 2026-09-29; logo sent by the sponsor). -->
+               the Sembi tile added 2026-09-29; logo sent by the sponsor). {% endcomment %}
           <a href="https://www.testrail.com/" target="_blank" rel="noopener" aria-label="TestRail by Sembi" data-sponsor="TestRail" data-tier="Platinum sponsor"><img src="./assets/img/testrail-logo-400.webp" width="160" height="49" loading="lazy" alt="TestRail by Sembi" decoding="async"></a>
-          <!-- OpenText (Platinum, client request 2026-10-09; logo sent by the client;
-               pitch sent by the client 2026-10-27). -->
+          {% comment %} OpenText (Platinum, client request 2026-10-09; logo sent by the client;
+               pitch sent by the client 2026-10-27). {% endcomment %}
           <a href="https://www.opentext.com/" target="_blank" rel="noopener" aria-label="OpenText" data-sponsor="OpenText" data-tier="Platinum sponsor" data-pitch="OpenText™ is a global leader in data management for enterprise AI, helping organizations protect, govern, and activate their data with confidence. Our technologies turn data into information with context to form the knowledge base for enterprise AI. Learn more at www.opentext.com.||Software teams are shipping faster than ever. AI assistants and agents now help write, test, and release code, and the pace keeps climbing. But speed only pays off when teams can trust what reaches production.||The OpenText Application Delivery Management (ADM) helps enterprises get both. We bring planning, testing, quality, and delivery together so teams can embrace AI-driven development while knowing every release is tested, traceable, and ready for an audit.||Speed and confidence. No trade-off required.||Our platform complements the tools your developers already use, including popular AI coding assistants, and offers more than 250 integrations across CI/CD, cloud, and collaboration platforms. We add the quality checks and visibility that help AI-generated work hold up once it&rsquo;s live.||The portfolio spans the full software lifecycle: OpenText Core Software Delivery Platform connects teams and workflows from plan to run, Application Quality Management (ALM/QC) gives organizations a single view of quality and test coverage, Functional Testing (UFT) uses AI to speed up test creation and reduce maintenance, Performance Engineering (LoadRunner) shows how applications behave under real-world load before users find out the hard way, and OpenText DevOps Aviator brings generative AI into everyday work, so engineers spend less time on repetitive tasks.||Large enterprises rely on us to deliver software at scale, including many in highly regulated industries like financial services, life sciences, and government.||It runs as SaaS, in a private cloud, or on-premises, so teams can modernize on their own terms."><img src="./assets/img/opentext-logo-400.webp" width="170" height="33" loading="lazy" alt="OpenText" decoding="async"></a>
         </div>
       </div>
 
-      <!-- Thales must be credited as "Thales" only — never the legal entity
-           name — per the sponsor's own communication guidance. -->
+      {% comment %} Thales must be credited as "Thales" only — never the legal entity
+           name — per the sponsor's own communication guidance. {% endcomment %}
       <div class="reveal" style="margin-bottom:var(--space-8);">
         <h3 class="sponsor-tier-heading sponsor-tier-heading--gold">Gold sponsors</h3>
         <div class="sponsor-strip">
           <a href="https://www.thalesgroup.com/en/cybersecurity" target="_blank" rel="noopener" aria-label="Thales" data-sponsor="Thales" data-tier="Gold sponsor" data-pitch="The most trusted organisations in the world rely on Thales for cybersecurity solutions that keep critical assets safe. With more than 6,000 cybersecurity experts worldwide, its portfolio protects applications, data and identities, including services that close compliance gaps, detect and monitor threats and strengthen defences.||Thales invests in the continuous development of its portfolio by leveraging the latest artificial intelligence and post-quantum cryptography technologies."><img src="./assets/img/thales-logo.svg" width="160" height="36" loading="lazy" alt="Thales" decoding="async"></a>
-          <!-- SnT, the University of Luxembourg's research centre (client
+          {% comment %} SnT, the University of Luxembourg's research centre (client
                request, 2026-10-07; logo and pitch sent by SnT). The separate
                University of Luxembourg tile was removed on 2026-10-09: the
-               university only wants the combined uni.lu + SnT logo. -->
+               university only wants the combined uni.lu + SnT logo. {% endcomment %}
           <a class="sponsor-tile--wide" href="https://www.uni.lu/snt-en/" target="_blank" rel="noopener" aria-label="SnT, Interdisciplinary Centre for Security, Reliability and Trust" data-sponsor="SnT" data-tier="Gold sponsor" data-pitch="The Interdisciplinary Centre for Security, Reliability and Trust (SnT) is the University of Luxembourg&rsquo;s research centre for digital innovation. SnT conducts internationally competitive research in areas including autonomous systems, cybersecurity, fintech, space systems, artificial intelligence, and quantum technologies.||The centre&rsquo;s unique Partnership Programme includes over 70 industry, government, and societal partners, ensuring real-world challenges shape research and research fuels innovation. This collaborative approach delivers lasting strategic advantages, strengthens Luxembourg&rsquo;s digital sovereignty, and serves society."><img src="./assets/img/snt-logo-400.webp" width="160" height="52" loading="lazy" alt="SnT, Interdisciplinary Centre for Security, Reliability and Trust" decoding="async"></a>
         </div>
       </div>
 
-      <!-- No Silver tier on the homepage: nobody in it for 2026 (client,
-           2026-10-07). -->
+      {% comment %} No Silver tier on the homepage: nobody in it for 2026 (client,
+           2026-10-07). {% endcomment %}
 
-      <!-- Partners sit under the tiers rather than in a section of their own —
+      {% comment %} Partners sit under the tiers rather than in a section of their own —
            they belong to the same "who backs LSTE" answer. A4Q and Silicon
            Luxembourg were confirmed and their logos supplied by the client on
            2026-08-27; nobody else from past editions is confirmed for 2026, so
@@ -324,42 +330,42 @@ redirect_from:
            supplied), so initSponsorModal() skips them.
 
            #partners stays as an id, not a section, so /#partners links
-           keep landing here. -->
+           keep landing here. {% endcomment %}
       <div class="reveal" id="partners">
         <h3 class="sponsor-tier-heading sponsor-tier-heading--partners">Partners</h3>
         <div class="sponsor-strip">
           <a href="https://allianceforqualification.com/" target="_blank" rel="noopener" aria-label="A4Q, Alliance for Qualification"><img src="./assets/img/a4q-logo-400.webp" width="160" height="37" loading="lazy" alt="A4Q, Alliance for Qualification" decoding="async"></a>
           <a href="https://www.siliconluxembourg.lu/" target="_blank" rel="noopener" aria-label="Silicon Luxembourg"><img src="./assets/img/silicon-luxembourg-logo-400.webp" width="120" height="82" loading="lazy" alt="Silicon Luxembourg" decoding="async"></a>
-          <!-- GASQ and ISTQB confirmed as 2026 partners (client, 2026-10-01). -->
+          {% comment %} GASQ and ISTQB confirmed as 2026 partners (client, 2026-10-01). {% endcomment %}
           <a href="https://www.gasq.org/" target="_blank" rel="noopener" aria-label="GASQ"><img src="./assets/img/GASQ_Logo-400.webp" width="160" height="39" loading="lazy" alt="GASQ" decoding="async"></a>
           <a href="https://www.istqb.org/" target="_blank" rel="noopener" aria-label="ISTQB"><img src="./assets/img/istqb_logo-1920w-1024x585-1-400.webp" width="160" height="92" loading="lazy" alt="ISTQB" decoding="async"></a>
-          <!-- CFTL, the French ISTQB board, added as a partner (client request, 2026-11-12). -->
+          {% comment %} CFTL, the French ISTQB board, added as a partner (client request, 2026-11-12). {% endcomment %}
           <a href="https://cftl.fr/" target="_blank" rel="noopener" aria-label="Comité Français des tests logiciels (CFTL)"><img src="./assets/img/cftl-logo-400.webp" width="160" height="52" loading="lazy" alt="Comité Français des tests logiciels (CFTL)" decoding="async"></a>
-          <!-- DLH, the Ministry of Education's IT training centre in Belval, added as a partner (client request, 2026-11-16). Logo from letzdata.public.lu, background made transparent. -->
+          {% comment %} DLH, the Ministry of Education's IT training centre in Belval, added as a partner (client request, 2026-11-16). Logo from letzdata.public.lu, background made transparent. {% endcomment %}
           <a href="https://www.dlh.lu/" target="_blank" rel="noopener" aria-label="Digital Learning Hub (DLH)"><img src="./assets/img/dlh-logo-400.webp" width="120" height="82" loading="lazy" alt="Digital Learning Hub (DLH)" decoding="async"></a>
-          <!-- ADEM, Luxembourg's public employment agency, added as a partner (client request, 2026-11-16). Logo rendered from adem.public.lu's own SVG. -->
+          {% comment %} ADEM, Luxembourg's public employment agency, added as a partner (client request, 2026-11-16). Logo rendered from adem.public.lu's own SVG. {% endcomment %}
           <a href="https://adem.public.lu/" target="_blank" rel="noopener" aria-label="ADEM, Agence pour le développement de l'emploi"><img src="./assets/img/adem-logo-400.webp" width="120" height="62" loading="lazy" alt="ADEM, Agence pour le développement de l'emploi" decoding="async"></a>
-          <!-- IT Nation by Makana added as a partner (client request, 2026-11-17). Client's white logo recoloured #111827 for the white tile, transparent margins trimmed. -->
+          {% comment %} IT Nation by Makana added as a partner (client request, 2026-11-17). Client's white logo recoloured #111827 for the white tile, transparent margins trimmed. {% endcomment %}
           <a href="https://itnation.lu/" target="_blank" rel="noopener" aria-label="IT Nation by Makana"><img src="./assets/img/itnation-logo-400.webp" width="160" height="42" loading="lazy" alt="IT Nation by Makana" decoding="async"></a>
-          <!-- Q-Bot and Q-Guard, Q-Leap's own testing products (client request, 2026-10-09). -->
+          {% comment %} Q-Bot and Q-Guard, Q-Leap's own testing products (client request, 2026-10-09). {% endcomment %}
           <a href="https://q-bot.eu/" target="_blank" rel="noopener" aria-label="Q-Bot"><img src="./assets/img/qbot-logo-300.webp" width="160" height="46" loading="lazy" alt="Q-Bot" decoding="async"></a>
           <a href="https://q-guard.app/" target="_blank" rel="noopener" aria-label="Q-Guard"><img src="./assets/img/QGUARD_01-logo-400.webp" width="160" height="42" loading="lazy" alt="Q-Guard" decoding="async"></a>
         </div>
       </div>
 
-      <p class="text-center reveal" style="margin-top:var(--space-8);"><a class="btn btn--outline" href="./become-a-sponsor/index.html">Become a sponsor <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></p>
+      <p class="text-center reveal" style="margin-top:var(--space-8);"><a class="btn btn--primary" href="./become-a-sponsor/index.html">Sponsor LSTE 2027 <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></p>
 
-      <!-- One dialog, repopulated from whichever tile was clicked — no
-           per-sponsor markup to keep in sync. -->
+      {% comment %} One dialog, repopulated from whichever tile was clicked — no
+           per-sponsor markup to keep in sync. {% endcomment %}
       <div class="modal-backdrop" id="sponsor-modal" role="dialog" aria-modal="true" aria-labelledby="sponsor-modal-name" hidden>
         <div class="modal-dialog sponsor-modal-dialog">
           <button type="button" class="sponsor-modal__close" id="sponsor-modal-close" aria-label="Close"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
           <div class="sponsor-modal__plate">
-            <img id="sponsor-modal-logo" src="" alt="" decoding="async">
+            <img id="sponsor-modal-logo" alt="" decoding="async">
           </div>
           <div class="sponsor-modal__body">
             <span class="eyebrow eyebrow--lime" id="sponsor-modal-tier"></span>
-            <h2 id="sponsor-modal-name"></h2>
+            <h2 id="sponsor-modal-name">Sponsor</h2>
             <div class="sponsor-modal__pitch" id="sponsor-modal-pitch"></div>
             <a class="btn btn--primary" id="sponsor-modal-link" href="#" target="_blank" rel="noopener">Visit website <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
           </div>
@@ -369,11 +375,11 @@ redirect_from:
     </div>
   </section>
 
-  <!-- Why attend: the "5 formats" framing (Keynotes/Workshops/Panels/
+  {% comment %} Why attend: the "5 formats" framing (Keynotes/Workshops/Panels/
        Exhibition/Networking) told from the attendee's side (what you
        get). The same 5 formats, from the sponsor's side (visibility),
        live on /become-a-sponsor/ using .numbered-card instead — kept
-       off the homepage now that the Sponsors teaser below is short. -->
+       off the homepage now that the Sponsors teaser below is short. {% endcomment %}
   <section class="section section--alt" aria-labelledby="why-heading">
     <div class="container">
       <span class="eyebrow eyebrow--cyan reveal">Why come</span>
@@ -412,9 +418,9 @@ redirect_from:
     </div>
   </section>
 
-  <!-- LSTE 2026 in pictures (post-event mode, 2026-12-01): replaces the
+  {% comment %} LSTE 2026 in pictures (post-event mode, 2026-12-01): replaces the
        2026 programme grid, which stays on /schedule/ as an archive. Same
-       masonry/lightbox markup as /gallery/; photos by Silicon Luxembourg. -->
+       masonry/lightbox markup as /gallery/; photos by Silicon Luxembourg. {% endcomment %}
   <section class="section" id="lste-2026-photos" aria-labelledby="photos-2026-heading">
     <div class="container">
       <div class="section-head reveal">
@@ -461,7 +467,7 @@ redirect_from:
     </div>
   </section>
 
-  <!-- Speakers preview (2026-09-29, client request): a light carousel
+  {% comment %} Speakers preview (2026-09-29, client request): a light carousel
        right after the programme, as a human pause between programme and
        sponsors. A preview only — photo, name, organisation, the talk in
        one line; the bios stay on /speakers/. It loops on its own, slowly
@@ -470,7 +476,7 @@ redirect_from:
        on hover/focus, and sits still as a scrollable row under
        prefers-reduced-motion. No arrows, at the client's request. The
        photos reuse the .speaker-photo--* framing from the speaker cards
-       (home.css). Order follows the running order of the day. -->
+       (home.css). Order follows the running order of the day. {% endcomment %}
   <section class="section section--alt speaker-preview" aria-labelledby="speaker-preview-heading">
     <div class="container">
       <div class="speaker-preview__head reveal">
@@ -483,7 +489,7 @@ redirect_from:
       <ul class="js-auto-scroll__track speaker-preview__track" aria-label="Speakers">
           <li class="speaker-slide">
             <a class="speaker-slide__link" href="./speakers/index.html">
-              <picture class="speaker-slide__photo speaker-photo--avanti-sharma" aria-hidden="true"><source type="image/webp" srcset="./assets/img/speaker-avanti-sharma-480.webp"><img src="./assets/img/speaker-avanti-sharma-480.jpg" width="480" height="480" alt="" loading="lazy" decoding="async"></picture>
+              <picture class="speaker-slide__photo speaker-photo--avanti-sharma" aria-hidden="true"><source type="image/webp" srcset="./assets/img/speaker-avanti-sharma-480.webp"><img src="./assets/img/speaker-avanti-sharma-480.jpg" width="480" height="480" alt="Avanti Sharma, Workshop4Me" loading="lazy" decoding="async"></picture>
               <span class="speaker-slide__name">Avanti Sharma</span>
               <span class="speaker-slide__org">Workshop4Me</span>
               <span class="speaker-slide__talk">Master of Ceremonies · opening</span>
@@ -491,15 +497,15 @@ redirect_from:
           </li>
           <li class="speaker-slide">
             <a class="speaker-slide__link" href="./speakers/index.html">
-              <picture class="speaker-slide__photo speaker-photo--olivier-denoo" aria-hidden="true"><source type="image/webp" srcset="./assets/img/speaker-olivier-denoo-480.webp"><img src="./assets/img/speaker-olivier-denoo-480.jpg" width="480" height="480" alt="" loading="lazy" decoding="async"></picture>
+              <picture class="speaker-slide__photo speaker-photo--olivier-denoo" aria-hidden="true"><source type="image/webp" srcset="./assets/img/speaker-olivier-denoo-480.webp"><img src="./assets/img/speaker-olivier-denoo-480.jpg" width="480" height="480" alt="Olivier Denoo" loading="lazy" decoding="async"></picture>
               <span class="speaker-slide__name">Olivier Denoo</span>
-              <span class="speaker-slide__org">CFTL · ISTQB</span>
+              <span class="speaker-slide__org">President, CFTL &middot; Vice-President, ISTQB</span>
               <span class="speaker-slide__talk">Fast &amp; Furious – The Tester in 5 Years: AI Perspectives</span>
             </a>
           </li>
           <li class="speaker-slide">
             <a class="speaker-slide__link" href="./speakers/index.html">
-              <picture class="speaker-slide__photo speaker-photo--eric-riou-du-cosquer" aria-hidden="true"><source type="image/webp" srcset="./assets/img/speaker-eric-riou-du-cosquer-480.webp"><img src="./assets/img/speaker-eric-riou-du-cosquer-480.jpg" width="480" height="480" alt="" loading="lazy" decoding="async"></picture>
+              <picture class="speaker-slide__photo speaker-photo--eric-riou-du-cosquer" aria-hidden="true"><source type="image/webp" srcset="./assets/img/speaker-eric-riou-du-cosquer-480.webp"><img src="./assets/img/speaker-eric-riou-du-cosquer-480.jpg" width="480" height="480" alt="Eric Riou du Cosquer, Certilog" loading="lazy" decoding="async"></picture>
               <span class="speaker-slide__name">Eric Riou du Cosquer</span>
               <span class="speaker-slide__org">Certilog</span>
               <span class="speaker-slide__talk">AI for Business Analysts: From Requirements to Better Solutions</span>
@@ -507,7 +513,7 @@ redirect_from:
           </li>
           <li class="speaker-slide">
             <a class="speaker-slide__link" href="./speakers/index.html">
-              <picture class="speaker-slide__photo speaker-photo--dominique-righetto" aria-hidden="true"><source type="image/webp" srcset="./assets/img/speaker-dominique-righetto-480.webp"><img src="./assets/img/speaker-dominique-righetto-480.jpg" width="480" height="480" alt="" loading="lazy" decoding="async"></picture>
+              <picture class="speaker-slide__photo speaker-photo--dominique-righetto" aria-hidden="true"><source type="image/webp" srcset="./assets/img/speaker-dominique-righetto-480.webp"><img src="./assets/img/speaker-dominique-righetto-480.jpg" width="480" height="480" alt="Dominique Righetto, Thales" loading="lazy" decoding="async"></picture>
               <span class="speaker-slide__name">Dominique Righetto</span>
               <span class="speaker-slide__org">Thales</span>
               <span class="speaker-slide__talk">The Devil Is in the Payloads</span>
@@ -515,7 +521,7 @@ redirect_from:
           </li>
           <li class="speaker-slide">
             <a class="speaker-slide__link" href="./speakers/index.html">
-              <picture class="speaker-slide__photo speaker-photo--ouamar-nedil" aria-hidden="true"><source type="image/webp" srcset="./assets/img/speaker-ouamar-nedil-480.webp"><img src="./assets/img/speaker-ouamar-nedil-480.jpg" width="480" height="480" alt="" loading="lazy" decoding="async"></picture>
+              <picture class="speaker-slide__photo speaker-photo--ouamar-nedil" aria-hidden="true"><source type="image/webp" srcset="./assets/img/speaker-ouamar-nedil-480.webp"><img src="./assets/img/speaker-ouamar-nedil-480.jpg" width="480" height="480" alt="Ouamar Nedil, OctoPerf" loading="lazy" decoding="async"></picture>
               <span class="speaker-slide__name">Ouamar Nedil</span>
               <span class="speaker-slide__org">OctoPerf</span>
               <span class="speaker-slide__talk">AI &amp; performance testing in natural language</span>
@@ -523,7 +529,7 @@ redirect_from:
           </li>
           <li class="speaker-slide">
             <a class="speaker-slide__link" href="./speakers/index.html">
-              <picture class="speaker-slide__photo speaker-photo--cristiano-cunha" aria-hidden="true"><source type="image/webp" srcset="./assets/img/speaker-cristiano-cunha-480.webp"><img src="./assets/img/speaker-cristiano-cunha-480.jpg" width="480" height="480" alt="" loading="lazy" decoding="async"></picture>
+              <picture class="speaker-slide__photo speaker-photo--cristiano-cunha" aria-hidden="true"><source type="image/webp" srcset="./assets/img/speaker-cristiano-cunha-480.webp"><img src="./assets/img/speaker-cristiano-cunha-480.jpg" width="480" height="480" alt="Cristiano Cunha, Xray" loading="lazy" decoding="async"></picture>
               <span class="speaker-slide__name">Cristiano Cunha</span>
               <span class="speaker-slide__org">Xray</span>
               <span class="speaker-slide__talk">AI Meets Test Management</span>
@@ -531,7 +537,7 @@ redirect_from:
           </li>
           <li class="speaker-slide">
             <a class="speaker-slide__link" href="./speakers/index.html">
-              <picture class="speaker-slide__photo speaker-photo--christophe-cressend" aria-hidden="true"><source type="image/webp" srcset="./assets/img/speaker-christophe-cressend-480.webp"><img src="./assets/img/speaker-christophe-cressend-480.jpg" width="480" height="480" alt="" loading="lazy" decoding="async"></picture>
+              <picture class="speaker-slide__photo speaker-photo--christophe-cressend" aria-hidden="true"><source type="image/webp" srcset="./assets/img/speaker-christophe-cressend-480.webp"><img src="./assets/img/speaker-christophe-cressend-480.jpg" width="480" height="480" alt="Christophe Cressend, Agilitest" loading="lazy" decoding="async"></picture>
               <span class="speaker-slide__name">Christophe Cressend</span>
               <span class="speaker-slide__org">Agilitest</span>
               <span class="speaker-slide__talk">From User Stories to AI-Generated Automated Tests</span>
@@ -539,7 +545,7 @@ redirect_from:
           </li>
           <li class="speaker-slide">
             <a class="speaker-slide__link" href="./speakers/index.html">
-              <picture class="speaker-slide__photo speaker-photo--maxime-goanvic" aria-hidden="true"><source type="image/webp" srcset="./assets/img/speaker-maxime-goanvic-480.webp"><img src="./assets/img/speaker-maxime-goanvic-480.jpg" width="480" height="480" alt="" loading="lazy" decoding="async"></picture>
+              <picture class="speaker-slide__photo speaker-photo--maxime-goanvic" aria-hidden="true"><source type="image/webp" srcset="./assets/img/speaker-maxime-goanvic-480.webp"><img src="./assets/img/speaker-maxime-goanvic-480.jpg" width="480" height="480" alt="Maxime Goanvic, Agilitest" loading="lazy" decoding="async"></picture>
               <span class="speaker-slide__name">Maxime Goanvic</span>
               <span class="speaker-slide__org">Agilitest</span>
               <span class="speaker-slide__talk">Workshop 3 · Agilitest</span>
@@ -547,7 +553,7 @@ redirect_from:
           </li>
           <li class="speaker-slide">
             <a class="speaker-slide__link" href="./speakers/index.html">
-              <picture class="speaker-slide__photo speaker-photo--domenico-bianculli" aria-hidden="true"><source type="image/webp" srcset="./assets/img/speaker-domenico-bianculli-480.webp"><img src="./assets/img/speaker-domenico-bianculli-480.jpg" width="480" height="480" alt="" loading="lazy" decoding="async"></picture>
+              <picture class="speaker-slide__photo speaker-photo--domenico-bianculli" aria-hidden="true"><source type="image/webp" srcset="./assets/img/speaker-domenico-bianculli-480.webp"><img src="./assets/img/speaker-domenico-bianculli-480.jpg" width="480" height="480" alt="Domenico Bianculli, University of Luxembourg" loading="lazy" decoding="async"></picture>
               <span class="speaker-slide__name">Domenico Bianculli</span>
               <span class="speaker-slide__org">University of Luxembourg</span>
               <span class="speaker-slide__talk">Mining What Your Users Really Do for Better Software Testing</span>
@@ -555,7 +561,7 @@ redirect_from:
           </li>
           <li class="speaker-slide">
             <a class="speaker-slide__link" href="./speakers/index.html">
-              <picture class="speaker-slide__photo speaker-photo--ritabrata-banerjee" aria-hidden="true"><source type="image/webp" srcset="./assets/img/speaker-ritabrata-banerjee-480.webp"><img src="./assets/img/speaker-ritabrata-banerjee-480.jpg" width="480" height="480" alt="" loading="lazy" decoding="async"></picture>
+              <picture class="speaker-slide__photo speaker-photo--ritabrata-banerjee" aria-hidden="true"><source type="image/webp" srcset="./assets/img/speaker-ritabrata-banerjee-480.webp"><img src="./assets/img/speaker-ritabrata-banerjee-480.jpg" width="480" height="480" alt="Ritabrata Banerjee, Q-Leap" loading="lazy" decoding="async"></picture>
               <span class="speaker-slide__name">Ritabrata Banerjee</span>
               <span class="speaker-slide__org">Q-Leap</span>
               <span class="speaker-slide__talk">Mining What Your Users Really Do for Better Software Testing</span>
@@ -563,7 +569,7 @@ redirect_from:
           </li>
           <li class="speaker-slide">
             <a class="speaker-slide__link" href="./speakers/index.html">
-              <picture class="speaker-slide__photo speaker-photo--julien-desmulier" aria-hidden="true"><source type="image/webp" srcset="./assets/img/speaker-julien-desmulier-480.webp"><img src="./assets/img/speaker-julien-desmulier-480.jpg" width="480" height="480" alt="" loading="lazy" decoding="async"></picture>
+              <picture class="speaker-slide__photo speaker-photo--julien-desmulier" aria-hidden="true"><source type="image/webp" srcset="./assets/img/speaker-julien-desmulier-480.webp"><img src="./assets/img/speaker-julien-desmulier-480.jpg" width="480" height="480" alt="Julien Desmulier, Q-Leap" loading="lazy" decoding="async"></picture>
               <span class="speaker-slide__name">Julien Desmulier</span>
               <span class="speaker-slide__org">Q-Leap</span>
               <span class="speaker-slide__talk">Workshop 4 · Q-Guard by Q-Leap</span>
@@ -571,7 +577,7 @@ redirect_from:
           </li>
           <li class="speaker-slide">
             <a class="speaker-slide__link" href="./speakers/index.html">
-              <picture class="speaker-slide__photo speaker-photo--sylvain-perez" aria-hidden="true"><source type="image/webp" srcset="./assets/img/speaker-sylvain-perez-480.webp"><img src="./assets/img/speaker-sylvain-perez-480.jpg" width="480" height="480" alt="" loading="lazy" decoding="async"></picture>
+              <picture class="speaker-slide__photo speaker-photo--sylvain-perez" aria-hidden="true"><source type="image/webp" srcset="./assets/img/speaker-sylvain-perez-480.webp"><img src="./assets/img/speaker-sylvain-perez-480.jpg" width="480" height="480" alt="Sylvain Perez, Q-Leap" loading="lazy" decoding="async"></picture>
               <span class="speaker-slide__name">Sylvain Perez</span>
               <span class="speaker-slide__org">Q-Leap</span>
               <span class="speaker-slide__talk">Workshop 5 · Q-Bot</span>
@@ -579,7 +585,7 @@ redirect_from:
           </li>
           <li class="speaker-slide">
             <a class="speaker-slide__link" href="./speakers/index.html">
-              <picture class="speaker-slide__photo speaker-photo--nikola-krstic" aria-hidden="true"><source type="image/webp" srcset="./assets/img/speaker-nikola-krstic-480.webp"><img src="./assets/img/speaker-nikola-krstic-480.jpg" width="480" height="480" alt="" loading="lazy" decoding="async"></picture>
+              <picture class="speaker-slide__photo speaker-photo--nikola-krstic" aria-hidden="true"><source type="image/webp" srcset="./assets/img/speaker-nikola-krstic-480.webp"><img src="./assets/img/speaker-nikola-krstic-480.jpg" width="480" height="480" alt="Nikola Krstic, Q-Leap" loading="lazy" decoding="async"></picture>
               <span class="speaker-slide__name">Nikola Krstic</span>
               <span class="speaker-slide__org">Q-Leap</span>
               <span class="speaker-slide__talk">Workshop 5 · Q-Bot</span>
@@ -587,7 +593,7 @@ redirect_from:
           </li>
           <li class="speaker-slide">
             <a class="speaker-slide__link" href="./speakers/index.html">
-              <picture class="speaker-slide__photo speaker-photo--joao-portugues" aria-hidden="true"><source type="image/webp" srcset="./assets/img/speaker-joao-portugues-480.webp"><img src="./assets/img/speaker-joao-portugues-480.jpg" width="480" height="480" alt="" loading="lazy" decoding="async"></picture>
+              <picture class="speaker-slide__photo speaker-photo--joao-portugues" aria-hidden="true"><source type="image/webp" srcset="./assets/img/speaker-joao-portugues-480.webp"><img src="./assets/img/speaker-joao-portugues-480.jpg" width="480" height="480" alt="Jo&atilde;o Portugu&ecirc;s, POST Luxembourg" loading="lazy" decoding="async"></picture>
               <span class="speaker-slide__name">Jo&atilde;o Portugu&ecirc;s</span>
               <span class="speaker-slide__org">POST Luxembourg</span>
               <span class="speaker-slide__talk">Workshop 5 · Q-Bot</span>
@@ -595,7 +601,7 @@ redirect_from:
           </li>
           <li class="speaker-slide">
             <a class="speaker-slide__link" href="./speakers/index.html">
-              <picture class="speaker-slide__photo speaker-photo--gerd-fladrich" aria-hidden="true"><source type="image/webp" srcset="./assets/img/speaker-gerd-fladrich-480.webp"><img src="./assets/img/speaker-gerd-fladrich-480.jpg" width="480" height="480" alt="" loading="lazy" decoding="async"></picture>
+              <picture class="speaker-slide__photo speaker-photo--gerd-fladrich" aria-hidden="true"><source type="image/webp" srcset="./assets/img/speaker-gerd-fladrich-480.webp"><img src="./assets/img/speaker-gerd-fladrich-480.jpg" width="480" height="480" alt="Gerd Fladrich, Fladrich Consulting" loading="lazy" decoding="async"></picture>
               <span class="speaker-slide__name">Gerd Fladrich</span>
               <span class="speaker-slide__org">Fladrich Consulting</span>
               <span class="speaker-slide__talk">Keynote · OpenText</span>
@@ -603,7 +609,7 @@ redirect_from:
           </li>
           <li class="speaker-slide">
             <a class="speaker-slide__link" href="./speakers/index.html">
-              <picture class="speaker-slide__photo speaker-photo--jerry-saelemakers" aria-hidden="true"><source type="image/webp" srcset="./assets/img/speaker-jerry-saelemakers-480.webp"><img src="./assets/img/speaker-jerry-saelemakers-480.jpg" width="480" height="480" alt="" loading="lazy" decoding="async"></picture>
+              <picture class="speaker-slide__photo speaker-photo--jerry-saelemakers" aria-hidden="true"><source type="image/webp" srcset="./assets/img/speaker-jerry-saelemakers-480.webp"><img src="./assets/img/speaker-jerry-saelemakers-480.jpg" width="480" height="480" alt="Jerry Saelemakers, OpenText" loading="lazy" decoding="async"></picture>
               <span class="speaker-slide__name">Jerry Saelemakers</span>
               <span class="speaker-slide__org">OpenText</span>
               <span class="speaker-slide__talk">Keynote · OpenText</span>
@@ -611,7 +617,7 @@ redirect_from:
           </li>
           <li class="speaker-slide">
             <a class="speaker-slide__link" href="./speakers/index.html">
-              <picture class="speaker-slide__photo speaker-photo--emiliana-pali" aria-hidden="true"><source type="image/webp" srcset="./assets/img/speaker-emiliana-pali-480.webp"><img src="./assets/img/speaker-emiliana-pali-480.jpg" width="480" height="480" alt="" loading="lazy" decoding="async"></picture>
+              <picture class="speaker-slide__photo speaker-photo--emiliana-pali" aria-hidden="true"><source type="image/webp" srcset="./assets/img/speaker-emiliana-pali-480.webp"><img src="./assets/img/speaker-emiliana-pali-480.jpg" width="480" height="480" alt="Emiliana Pali, LNDS" loading="lazy" decoding="async"></picture>
               <span class="speaker-slide__name">Emiliana Pali</span>
               <span class="speaker-slide__org">LNDS</span>
               <span class="speaker-slide__talk">Keynote · LNDS</span>
@@ -619,7 +625,7 @@ redirect_from:
           </li>
           <li class="speaker-slide">
             <a class="speaker-slide__link" href="./speakers/index.html">
-              <picture class="speaker-slide__photo speaker-photo--alessandro-merola" aria-hidden="true"><source type="image/webp" srcset="./assets/img/speaker-alessandro-merola-480.webp"><img src="./assets/img/speaker-alessandro-merola-480.jpg" width="480" height="480" alt="" loading="lazy" decoding="async"></picture>
+              <picture class="speaker-slide__photo speaker-photo--alessandro-merola" aria-hidden="true"><source type="image/webp" srcset="./assets/img/speaker-alessandro-merola-480.webp"><img src="./assets/img/speaker-alessandro-merola-480.jpg" width="480" height="480" alt="Alessandro Merola, LNDS" loading="lazy" decoding="async"></picture>
               <span class="speaker-slide__name">Alessandro Merola</span>
               <span class="speaker-slide__org">LNDS</span>
               <span class="speaker-slide__talk">Keynote · LNDS</span>
@@ -631,11 +637,11 @@ redirect_from:
     </div>
   </section>
 
-  <!-- Community beyond the event (2026-09-30): 3 curated LinkedIn posts at
+  {% comment %} Community beyond the event (2026-09-30): 3 curated LinkedIn posts at
        most, never a feed. Cards link straight to the post; the single CTA
        goes to the on-site /linkedin/ page. Thumbnails are the posts' own
        og:image, same as on /linkedin/. section--alt, so the sponsors after
-       it became plain and the news block alt. -->
+       it became plain and the news block alt. {% endcomment %}
   <section class="section" aria-labelledby="community-heading">
     <div class="container">
       <div class="section-head section-head--left reveal">
@@ -661,13 +667,13 @@ redirect_from:
     </div>
   </section>
 
-  <!-- News preview — shows the site is actively updated, not a static
+  {% comment %} News preview — shows the site is actively updated, not a static
        brochure. An auto-scrolling ticker (the 6 newest articles hosted on
        lste.lu, rendered from src/news/items.json by scripts/build-news.mjs,
        duplicated once for a seamless loop) rather than a static 2-up grid — pauses on
        hover/focus and sits still entirely under prefers-reduced-motion
        (see news-carousel rules in home.css + initNewsCarousel in main.js
-       for the hover/focus pause). -->
+       for the hover/focus pause). {% endcomment %}
   <section class="section section--alt" aria-labelledby="news-heading">
     <div class="container">
       <div class="section-head reveal">
@@ -785,13 +791,13 @@ redirect_from:
     </div>
   </section>
 
-  <!-- Tickets CTA: the page's closing conversion moment. Registration
+  {% comment %} Tickets CTA: the page's closing conversion moment. Registration
        only since 2026-09-29: the event is close and sponsor recruitment is
        closed, so the "Become a sponsor" button that sat here is gone (the
-       page is still in the More menu and the footer). -->
+       page is still in the More menu and the footer). {% endcomment %}
   <!--TICKETS_CTA_START-->
-<!-- Closing CTA, identical on every page (same as the homepage). Edit it here only:
-     scripts/inject-partials.mjs copies it between the TICKETS_CTA markers. -->
+{% comment %} Closing CTA, identical on every page (same as the homepage). Edit it here only:
+     scripts/inject-partials.mjs copies it between the TICKETS_CTA markers. {% endcomment %}
 <section class="tickets-cta" aria-labelledby="tickets-heading">
   <div class="tickets-cta__glow" aria-hidden="true"></div>
   <div class="container tickets-cta__inner reveal">
@@ -799,6 +805,7 @@ redirect_from:
     <h2 id="tickets-heading">Be part of LSTE 2027.</h2>
     <div class="hero__actions" style="justify-content:center;">
       <a class="btn btn--primary btn--lg" href="https://q-leap.odoo.com/en_GB/event/lste2027-33/register" target="_blank" rel="noopener">Get your free ticket <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+      <a class="btn btn--outline btn--lg" href="./become-a-sponsor/index.html">Become a sponsor</a>
     </div>
   </div>
 </section>
@@ -807,7 +814,7 @@ redirect_from:
 </main>
 
 <!--FOOTER_START-->
-<footer class="site-footer">
+<footer class="site-footer" lang="en">
   <div class="container">
     <div class="footer-grid">
       <div class="footer-brand">
@@ -869,7 +876,7 @@ redirect_from:
 <div class="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
   <button class="lightbox__close" aria-label="Close"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
   <button class="lightbox__prev" aria-label="Previous image"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></button>
-  <img class="lightbox__img" src="" alt="" decoding="async">
+  <img class="lightbox__img" alt="" decoding="async">
   <button class="lightbox__next" aria-label="Next image"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></button>
 </div>
 
