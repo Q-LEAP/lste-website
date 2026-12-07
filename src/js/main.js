@@ -88,43 +88,52 @@
     });
   }
 
-  /* ── Desktop nav "More" dropdown ──────────────────────────────── */
+  /* ── Desktop nav dropdowns ("Edition 2026", "More") ─────────────
+     Every .main-nav-item--dropdown holds a trigger button and its menu
+     (aria-controls). Opening one closes the others. */
   function initNavDropdown() {
-    const trigger = document.getElementById('nav-more-trigger');
-    const menu = document.getElementById('nav-more-menu');
-    if (!trigger || !menu) return;
+    const items = [...document.querySelectorAll('.main-nav-item--dropdown')]
+      .map((item) => {
+        const trigger = item.querySelector('.main-nav-link--dropdown');
+        const menu = trigger && document.getElementById(trigger.getAttribute('aria-controls'));
+        return trigger && menu ? { item, trigger, menu } : null;
+      })
+      .filter(Boolean);
+    if (!items.length) return;
 
-    function close() {
-      menu.hidden = true;
-      trigger.setAttribute('aria-expanded', 'false');
+    function close(d) {
+      d.menu.hidden = true;
+      d.trigger.setAttribute('aria-expanded', 'false');
     }
-    function open() {
-      menu.hidden = false;
-      trigger.setAttribute('aria-expanded', 'true');
+    function open(d) {
+      items.forEach((o) => { if (o !== d) close(o); });
+      d.menu.hidden = false;
+      d.trigger.setAttribute('aria-expanded', 'true');
     }
 
-    trigger.addEventListener('click', () => {
-      menu.hidden ? open() : close();
-    });
-    // Nothing unloads the page when the target is an in-page anchor on the
-    // current page (the nav's Sponsors entry, once initSamePageAnchors has
-    // rewritten it), so the menu has to close itself.
-    menu.addEventListener('click', (e) => {
-      if (e.target.closest('a')) close();
-    });
-    trigger.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape' && !menu.hidden) close();
-    });
-    menu.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape') { close(); trigger.focus(); }
+    items.forEach((d) => {
+      d.trigger.addEventListener('click', () => {
+        d.menu.hidden ? open(d) : close(d);
+      });
+      // Nothing unloads the page when the target is an in-page anchor on the
+      // current page (e.g. /#sponsors once initSamePageAnchors has rewritten
+      // it), so the menu has to close itself.
+      d.menu.addEventListener('click', (e) => {
+        if (e.target.closest('a')) close(d);
+      });
+      d.trigger.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && !d.menu.hidden) close(d);
+      });
+      d.menu.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') { close(d); d.trigger.focus(); }
+      });
     });
     document.addEventListener('click', (e) => {
-      if (!menu.hidden && !e.target.closest('.main-nav-item--dropdown')) close();
+      items.forEach((d) => { if (!d.menu.hidden && !d.item.contains(e.target)) close(d); });
     });
     document.addEventListener('focusout', (e) => {
-      if (menu.hidden) return;
       const next = e.relatedTarget;
-      if (!next || !next.closest('.main-nav-item--dropdown')) close();
+      items.forEach((d) => { if (!d.menu.hidden && (!next || !d.item.contains(next))) close(d); });
     });
   }
 

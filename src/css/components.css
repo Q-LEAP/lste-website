@@ -165,6 +165,12 @@
   .main-nav-list { gap: var(--space-4); }
   .main-nav { margin-right: var(--space-3); }
 }
+/* LSTE 2027 header (2026-12-07): "Edition 2026" + "Call for Speakers" and the
+   longer "Get your free 2027 ticket" button no longer fit next to the logo's
+   date tag below ~1100px; the date stays on the hero and on wider screens. */
+@media (min-width: 1024px) and (max-width: 1099px) {
+  .site-logo__tag { display: none; }
+}
 .main-nav-link { white-space: nowrap; }
 .main-nav-link {
   font-family: var(--font-mono);
