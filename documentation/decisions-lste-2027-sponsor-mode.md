@@ -1,5 +1,10 @@
 # LSTE 2027: decisions awaiting Q-Leap (audit of 7 Dec 2026)
 
+Decided on 7 Dec 2026: hero stays sponsor-first during the sponsor search;
+"Maximum ROI" removed; "100 % QA-focused" kept; "4 countries" tile replaced by
+LU·FR·BE·DE; "19 sponsors and partners in 2026" on /become-a-sponsor/;
+lste-2027.ics generated and linked from /venue/.
+
 Internal file (documentation/ is excluded from the Jekyll build). Nothing here
 is on the site. Every [TO CONFIRM] slot needs a verified value from Q-Leap; no
 figure, price or benefit below has been invented.

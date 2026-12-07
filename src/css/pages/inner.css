@@ -794,6 +794,11 @@
 .venue-hero__facts i { width: 1.1rem; flex-shrink: 0; color: var(--color-lime); }
 .venue-hero__facts strong { display: block; font-family: var(--font-heading); font-size: 1.25rem; font-weight: 600; color: var(--color-ink); }
 .venue-hero__date { font-family: var(--font-mono); font-size: 0.9375rem; letter-spacing: 0.04em; text-transform: uppercase; color: var(--color-ink); }
+/* "Add to calendar" links next to the date (2026-12-07): Google link plus
+   the static assets/downloads/lste-2027.ics from scripts/generate-ics.mjs. */
+.venue-hero__facts li:has(.venue-hero__calendar) { flex-wrap: wrap; }
+.venue-hero__calendar { flex-basis: 100%; padding-left: calc(1em + var(--space-3)); font-size: 0.875rem; color: var(--color-muted, var(--color-body-text)); }
+.venue-hero__calendar a { font-weight: 600; }
 .page-hero--venue .page-hero__intro { margin-top: var(--space-4); }
 .venue-hero__access { display: flex; align-items: center; gap: var(--space-2); margin: var(--space-2) 0 0; font-size: 0.9375rem; color: var(--color-muted); }
 .venue-hero__access i { color: var(--color-lime); }

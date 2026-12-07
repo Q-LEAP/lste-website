@@ -1,22 +1,23 @@
-// Generates a static .ics file for the LSTE 2026 event date, so the
-// "Add to calendar" button on /schedule/ works for Apple Calendar and
-// Outlook (Google Calendar gets its own render?action=TEMPLATE link,
-// authored directly in schedule/index.html, no generation needed there).
+// Generates a static .ics file for the next LSTE date, so the "Add to
+// calendar" link on /venue/ works for Apple Calendar and Outlook (Google
+// Calendar gets its own render?action=TEMPLATE link, authored directly in
+// venue/index.html). Older files (lste-2026.ics) are kept so links already
+// shared keep working.
 import { writeFile, mkdir } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const OUT_PATH = path.join(ROOT, 'assets/downloads/lste-2026.ics');
+const OUT_PATH = path.join(ROOT, 'assets/downloads/lste-2027.ics');
 
 const EVENT = {
-  uid: 'lste-2026@lste.lu',
-  summary: 'LSTE 2026 — Luxembourg Software Testing Event',
+  uid: 'lste-2027@lste.lu',
+  summary: 'LSTE 2027: Luxembourg Software Testing Event',
   // Luxembourg is UTC+1 (CET, no DST) in late November.
-  dtstart: '20261126T120000Z',
-  dtend: '20261126T200000Z',
+  dtstart: '20271125T120000Z',
+  dtend: '20271125T200000Z',
   location: 'Conference Center Hôtel Parc Belle-Vue, 5 Avenue Marie-Thérèse, L-2132 Luxembourg',
-  description: "Luxembourg's software testing conference, 8th edition. Free to attend. https://www.lste.lu/",
+  description: "Luxembourg's software testing conference, 9th edition. Free to attend. https://www.lste.lu/",
   url: 'https://www.lste.lu/',
 };
 
@@ -34,6 +35,8 @@ function foldLine(line) {
   let limit = 75;
   while (start < bytes.length) {
     let end = Math.min(start + limit, bytes.length);
+    // Never cut inside a multi-byte UTF-8 character (ô, é...).
+    while (end < bytes.length && (bytes[end] & 0xc0) === 0x80) end--;
     chunks.push(bytes.slice(start, end).toString('utf8'));
     start = end;
     limit = 74; // continuation lines lose 1 octet to the leading space

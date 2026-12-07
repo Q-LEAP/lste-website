@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//LSTE//Luxembourg Software Testing Event//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:lste-2027@lste.lu
+DTSTAMP:20261207T080303Z
+DTSTART:20271125T120000Z
+DTEND:20271125T200000Z
+SUMMARY:LSTE 2027: Luxembourg Software Testing Event
+LOCATION:Conference Center Hôtel Parc Belle-Vue\, 5 Avenue Marie-Thérèse
+ \, L-2132 Luxembourg
+DESCRIPTION:Luxembourg's software testing conference\, 9th edition. Free to
+  attend. https://www.lste.lu/
+URL:https://www.lste.lu/
+END:VEVENT
+END:VCALENDAR
