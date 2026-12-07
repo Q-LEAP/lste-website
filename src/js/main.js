@@ -923,6 +923,12 @@
     const emptyEl = document.getElementById('schedule-empty'); // optional: the homepage has none
     const appEl = document.getElementById('schedule-app');
     if (!appEl) return;
+    // /schedule/ is the hidden LSTE 2027 page (2026-12-07): its grid is
+    // tagged data-edition="2027" and stays on the "coming soon" state until
+    // the 2027 sessions exist. SESSIONS below is the 2026 programme, now
+    // shown on /previous-editions/edition-2026/#programme.
+    const gridTag = document.getElementById('schedule-grid');
+    if (gridTag && gridTag.dataset.edition === '2027') return;
 
     const EVENT_DATE = '2026-11-26'; // yyyy-mm-dd, for the "Now" line only
     const DAY_START = '13:00';

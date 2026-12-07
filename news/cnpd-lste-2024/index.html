@@ -23,7 +23,7 @@ redirect_from:
 <link rel="preload" href="../../assets/fonts/space-grotesk-variable.woff2?v=a0d054c4" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../assets/fonts/hanken-grotesk-variable.woff2?v=e9201edd" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../assets/fonts/jetbrains-mono-500.woff2?v=615a7673" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../assets/css/styles.css?v=680696e4">
+<link rel="stylesheet" href="../../assets/css/styles.css?v=baeb6bec">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -88,7 +88,9 @@ redirect_from:
          (Programme, Speakers, Sponsors) are grouped under an "Edition 2026"
          dropdown; Venue leaves the header (2027 venue not announced yet);
          Call for Speakers and Become a sponsor are top-level links. The
-         ticket button names 2027. Layout unchanged: logo left, links and
+         ticket button names 2027 ("Free 2027 ticket", short, 2026-12-07).
+         Edition 2026 = one merged page (/previous-editions/edition-2026/,
+         2026-12-07); /schedule/ and /speakers/ are hidden 2027 pages. Layout unchanged: logo left, links and
          ticket button on the far right (margin-left:auto on .main-nav, see
          components.css). News & Press stays footer-only. {% endcomment %}
     <nav class="main-nav" aria-label="Primary">
@@ -96,9 +98,10 @@ redirect_from:
         <li class="main-nav-item--dropdown">
           <button type="button" class="main-nav-link main-nav-link--dropdown" id="nav-2026-trigger" aria-expanded="false" aria-haspopup="true" aria-controls="nav-2026-menu">Edition 2026 <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></button>
           <ul class="main-nav-dropdown" id="nav-2026-menu" aria-labelledby="nav-2026-trigger" hidden>
-            <li><a href="../../schedule/index.html">Programme</a></li>
-            <li><a href="../../speakers/index.html">Speakers</a></li>
-            <li><a href="../../index.html#sponsors">Sponsors</a></li>
+            <li><a href="../../previous-editions/edition-2026/index.html">Overview</a></li>
+            <li><a href="../../previous-editions/edition-2026/index.html#speakers">Speakers</a></li>
+            <li><a href="../../previous-editions/edition-2026/index.html#programme">Programme</a></li>
+            <li><a href="../../previous-editions/edition-2026/index.html#sponsors">Sponsors</a></li>
           </ul>
         </li>
         <li><a class="main-nav-link" href="../../call-for-speakers/index.html">Call for Speakers</a></li>
@@ -116,7 +119,7 @@ redirect_from:
     </nav>
 
     <div class="header-actions">
-      <a class="btn btn--primary header-register-btn" href="../../register/index.html">Get your free 2027 ticket <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+      <a class="btn btn--primary header-register-btn" href="../../register/index.html">Free 2027 ticket <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
       <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="mobile-nav-panel" aria-label="Open menu">
         <span></span><span></span><span></span>
       </button>
@@ -129,11 +132,10 @@ redirect_from:
      ticket button; every other page is in the footer. {% endcomment %}
 <div class="mobile-nav-panel" id="mobile-nav-panel" lang="en">
   <ul class="mobile-nav-list">
-    <li><a href="../../schedule/index.html">Edition 2026 · Programme</a></li>
-    <li><a href="../../speakers/index.html">Edition 2026 · Speakers</a></li>
+    <li><a href="../../previous-editions/edition-2026/index.html">Edition 2026</a></li>
     <li><a href="../../call-for-speakers/index.html">Call for Speakers</a></li>
     <li><a href="../../become-a-sponsor/index.html">Become a sponsor</a></li>
-    <li><a class="btn btn--primary btn--block" href="../../register/index.html">Get your free 2027 ticket</a></li>
+    <li><a class="btn btn--primary btn--block" href="../../register/index.html">Free 2027 ticket</a></li>
   </ul>
 </div>
 
@@ -235,6 +237,6 @@ redirect_from:
 <!--FOOTER_END-->
 
 <button id="back-to-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i></button>
-<script src="../../assets/js/main.js?v=c2ca6c46" defer></script>
+<script src="../../assets/js/main.js?v=cc7feef7" defer></script>
 </body>
 </html>

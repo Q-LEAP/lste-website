@@ -5,12 +5,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Speakers: LSTE 2026</title>
-<meta name="description" content="The speakers of LSTE 2026, the software testing conference held on 26 November 2026 at Hôtel Parc Belle-Vue, Luxembourg. LSTE 2027 speakers to come.">
+<title>Speakers: LSTE 2027</title>
+<meta name="robots" content="noindex, follow">
+<meta name="description" content="The speakers of LSTE 2027, the free software testing conference on 25 November 2027 at Hôtel Parc Belle-Vue, Luxembourg City. Coming soon.">
 <link rel="canonical" href="https://www.lste.lu/speakers/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Speakers: LSTE 2026">
-<meta property="og:description" content="The speakers of LSTE 2026. The LSTE 2027 speakers will be announced here.">
+<meta property="og:title" content="Speakers: LSTE 2027">
+<meta property="og:description" content="The LSTE 2027 speakers will be announced here.">
 <meta property="og:url" content="https://www.lste.lu/speakers/">
 <meta property="og:image" content="https://www.lste.lu/assets/img/Conference-LSTE-2024--C2-A9Silicon-Luxembourg-scaled-1200.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -21,7 +22,7 @@
 <link rel="preload" href="../assets/fonts/space-grotesk-variable.woff2?v=a0d054c4" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/hanken-grotesk-variable.woff2?v=e9201edd" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/jetbrains-mono-500.woff2?v=615a7673" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/css/styles.css?v=680696e4">
+<link rel="stylesheet" href="../assets/css/styles.css?v=baeb6bec">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -58,7 +59,9 @@
          (Programme, Speakers, Sponsors) are grouped under an "Edition 2026"
          dropdown; Venue leaves the header (2027 venue not announced yet);
          Call for Speakers and Become a sponsor are top-level links. The
-         ticket button names 2027. Layout unchanged: logo left, links and
+         ticket button names 2027 ("Free 2027 ticket", short, 2026-12-07).
+         Edition 2026 = one merged page (/previous-editions/edition-2026/,
+         2026-12-07); /schedule/ and /speakers/ are hidden 2027 pages. Layout unchanged: logo left, links and
          ticket button on the far right (margin-left:auto on .main-nav, see
          components.css). News & Press stays footer-only. {% endcomment %}
     <nav class="main-nav" aria-label="Primary">
@@ -66,9 +69,10 @@
         <li class="main-nav-item--dropdown">
           <button type="button" class="main-nav-link main-nav-link--dropdown" id="nav-2026-trigger" aria-expanded="false" aria-haspopup="true" aria-controls="nav-2026-menu">Edition 2026 <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></button>
           <ul class="main-nav-dropdown" id="nav-2026-menu" aria-labelledby="nav-2026-trigger" hidden>
-            <li><a href="../schedule/index.html">Programme</a></li>
-            <li><a href="../speakers/index.html">Speakers</a></li>
-            <li><a href="../index.html#sponsors">Sponsors</a></li>
+            <li><a href="../previous-editions/edition-2026/index.html">Overview</a></li>
+            <li><a href="../previous-editions/edition-2026/index.html#speakers">Speakers</a></li>
+            <li><a href="../previous-editions/edition-2026/index.html#programme">Programme</a></li>
+            <li><a href="../previous-editions/edition-2026/index.html#sponsors">Sponsors</a></li>
           </ul>
         </li>
         <li><a class="main-nav-link" href="../call-for-speakers/index.html">Call for Speakers</a></li>
@@ -86,7 +90,7 @@
     </nav>
 
     <div class="header-actions">
-      <a class="btn btn--primary header-register-btn" href="../register/index.html">Get your free 2027 ticket <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+      <a class="btn btn--primary header-register-btn" href="../register/index.html">Free 2027 ticket <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
       <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="mobile-nav-panel" aria-label="Open menu">
         <span></span><span></span><span></span>
       </button>
@@ -99,11 +103,10 @@
      ticket button; every other page is in the footer. {% endcomment %}
 <div class="mobile-nav-panel" id="mobile-nav-panel" lang="en">
   <ul class="mobile-nav-list">
-    <li><a href="../schedule/index.html">Edition 2026 · Programme</a></li>
-    <li><a href="../speakers/index.html">Edition 2026 · Speakers</a></li>
+    <li><a href="../previous-editions/edition-2026/index.html">Edition 2026</a></li>
     <li><a href="../call-for-speakers/index.html">Call for Speakers</a></li>
     <li><a href="../become-a-sponsor/index.html">Become a sponsor</a></li>
-    <li><a class="btn btn--primary btn--block" href="../register/index.html">Get your free 2027 ticket</a></li>
+    <li><a class="btn btn--primary btn--block" href="../register/index.html">Free 2027 ticket</a></li>
   </ul>
 </div>
 
@@ -111,24 +114,20 @@
 
 <main id="main">
 
-  {% comment %} Speakers — its own page again since 2026-09-29, at the client's
-       request (it was a homepage #speakers block from 2026-09-28). One
-       card per confirmed speaker, the biography opened in #speaker-modal
-       by initSpeakerModal() in main.js; each card is a <details>, so
-       without JS it still unfolds in place.
-
-       Only speakers whose name the client has confirmed belong here — the
-       "to be announced" slots on /schedule/ have no named speaker yet, so
-       no card. Order follows the running order of the day. Photos are
-       square crops on the face (assets/img/speaker-*-480), filling the top
-       of the card; no photo yet → an initials square. Never fill this from
-       past editions or invent a bio (see documentation/README.md). {% endcomment %}
+  {% comment %} LSTE 2027 speakers page (2026-12-07, client): hidden for now —
+       out of the menu, noindex, out of the sitemap. The 2026 cards moved
+       to /previous-editions/edition-2026/#speakers (copy one from there as
+       the template: <details class="card speaker-card" data-logo=…> with
+       summary, photo, name, role, company and .speaker-card__bio). While
+       .speaker-grid is empty the "coming soon" block shows; remove it, the
+       robots noindex, and link the page from the nav once 2027 speakers are
+       confirmed. Never invent a speaker or a bio (documentation/README.md). {% endcomment %}
   <section class="page-hero">
     <div class="container">
       <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html">Home</a><span class="sep" aria-hidden="true">/</span><span aria-current="page">Speakers</span></nav>
-      <span class="eyebrow eyebrow--lime">Speakers</span>
-      <h1>Speakers of LSTE 2026.</h1>
-      <p class="page-hero__intro">The people who took the stage on 26 November 2026. Select a speaker to read their biography. The LSTE 2027 speakers will be announced here, and we&rsquo;re now looking for speakers and sponsors.</p>
+      <span class="eyebrow eyebrow--lime">Speakers &middot; 25 November 2027</span>
+      <h1>Speakers of LSTE 2027.</h1>
+      <p class="page-hero__intro">The people taking the stage at LSTE 2027 on Thursday 25 November 2027 will be announced here. We&rsquo;re now looking for speakers and sponsors.</p>
     </div>
   </section>
 
@@ -155,360 +154,14 @@
   <section class="section" id="speakers" aria-label="2026 speakers">
     <div class="container">
 
-      <div class="speaker-grid reveal">
-        <details class="card speaker-card">
-          <summary>
-            <picture class="speaker-card__photo speaker-photo--avanti-sharma" aria-hidden="true"><source type="image/webp" srcset="../assets/img/speaker-avanti-sharma-480.webp"><img src="../assets/img/speaker-avanti-sharma-480.jpg" width="480" height="480" alt="Avanti Sharma, Workshop4Me" loading="lazy" decoding="async"></picture>
-            <span class="badge badge--host speaker-card__tag">Master of Ceremonies</span>
-            <span class="speaker-card__name">Avanti Sharma</span>
-            <span class="role">Director of Artificial Intelligence &amp; Growth</span>
-            <span class="speaker-card__company">Workshop4Me</span>
-          </summary>
-          <div class="speaker-card__bio">
-            <p>Avanti Sharma was Master of Ceremonies for the Luxembourg Software Testing Event 2026, following her first appearance in this role in 2025.</p>
-            <p>A young technology leader, speaker and changemaker based in Luxembourg, Avanti is particularly active in the fields of artificial intelligence, digital education, STEM and innovation. Her growing involvement in AI brings an additional dimension to this year&rsquo;s edition, complementing the event&rsquo;s focus on software testing, quality and emerging technologies.</p>
-            <p>Beyond guiding the audience throughout the day, Avanti brings her energy, curiosity and fresh perspective to the LSTE, helping create a dynamic link between speakers, sessions and participants.</p>
-            <p>She is also Director of Artificial Intelligence &amp; Growth at Workshop4Me and Founder of L&euml;tz Make SDGs Happen, and is actively involved in Luxembourg&rsquo;s technology and innovation ecosystem.</p>
-            <p class="speaker-card__session"><span class="badge badge--keynote">Opening</span> <a href="../schedule/index.html">Opens the day at 13:30</a></p>
-          </div>
-        </details>
-        <details class="card speaker-card">
-          <summary>
-            <picture class="speaker-card__photo speaker-photo--olivier-denoo" aria-hidden="true"><source type="image/webp" srcset="../assets/img/speaker-olivier-denoo-480.webp"><img src="../assets/img/speaker-olivier-denoo-480.jpg" width="480" height="480" alt="Olivier Denoo" loading="lazy" decoding="async"></picture>
-            <span class="badge badge--keynote speaker-card__tag">Keynote</span>
-            <span class="speaker-card__name">Olivier Denoo</span>
-            <span class="role">President of the Comité Français des tests logiciels (CFTL) and Vice-President of the ISTQB</span>
-          </summary>
-          <div class="speaker-card__bio">
-            <p>Olivier Denoo served as President of the ISTQB&reg; from May 2019 to April 2023 and is now its Vice-President.</p>
-            <p>He is also President of the Comité Français des tests logiciels (CFTL), the French ISTQB&reg; board and official IREB, IQBBA and TMMi representative in France. The Comité Français des tests logiciels (CFTL) organises the JFTL, the largest software testing conference in Europe, with more than 1,200 attendees.</p>
-            <p>Olivier is Vice-President of ps_testware SAS, the French subsidiary of the ps_testware group, a QA consultancy.</p>
-            <p>An international speaker for nearly 30 years, he has spoken at numerous conferences on software testing and software quality. He actively contributes to the development of new certification schemes such as IQBBA (business analysis) and IREB (requirements engineering), and is the co-author of several books and articles on software testing.</p>
-            <p class="speaker-card__session"><span class="badge badge--keynote">Keynote</span> <a href="../schedule/index.html">Fast &amp; Furious – The Tester in 5 Years: AI Perspectives</a></p>
-          </div>
-        </details>
-        {% comment %} Eric's card was written from his public profiles (LinkedIn
-             headline: Certilog; IREB people profile) — the client sent only
-             his LinkedIn URL. Swap in his own bio when one arrives. {% endcomment %}
-        <details class="card speaker-card">
-          <summary>
-            <picture class="speaker-card__photo speaker-photo--eric-riou-du-cosquer" aria-hidden="true"><source type="image/webp" srcset="../assets/img/speaker-eric-riou-du-cosquer-480.webp"><img src="../assets/img/speaker-eric-riou-du-cosquer-480.jpg" width="480" height="480" alt="Eric Riou du Cosquer, Certilog" loading="lazy" decoding="async"></picture>
-            <span class="badge badge--keynote speaker-card__tag">Keynote</span>
-            <span class="speaker-card__name">Eric Riou du Cosquer</span>
-            <span class="role">TMMi Lead Assessor, ISTQB Secretary &amp; Comité Français des tests logiciels (CFTL) Accreditation Lead</span>
-            <span class="speaker-card__company">Certilog</span>
-          </summary>
-          <div class="speaker-card__bio">
-            <p>Eric Riou du Cosquer has worked on IT projects as a developer, tester and test manager, and now operates on large IT projects to make sure QA and test activities are professionally managed and implemented at every level, by every stakeholder.</p>
-            <p>He is a TMMi accredited assessor and trainer, ISTQB Full Advanced Level certified, a former General Secretary of the ISTQB and a past president of the French ISTQB national board. His work focuses on audit, consulting and training to strengthen requirements engineering and testing processes.</p>
-            <p class="speaker-card__session"><span class="badge badge--keynote">Keynote</span> <a href="../schedule/index.html">AI for Business Analysts: From Requirements to Better Solutions</a></p>
-          </div>
-        </details>
-        {% comment %} Dominique Righetto and Domenico Bianculli were named in the
-             client's second programme draft (2026-09-29); their photos and
-             Dominique's bio (verbatim from the client) came the same day.
-             Domenico still has no bio or role: add his when it arrives;
-             never write one. {% endcomment %}
-        <details class="card speaker-card" data-logo="/assets/img/thales-logo.svg" data-logo-alt="Thales">
-          <summary>
-            <picture class="speaker-card__photo speaker-photo--dominique-righetto" aria-hidden="true"><source type="image/webp" srcset="../assets/img/speaker-dominique-righetto-480.webp"><img src="../assets/img/speaker-dominique-righetto-480.jpg" width="480" height="480" alt="Dominique Righetto, Thales" loading="lazy" decoding="async"></picture>
-            <span class="badge badge--keynote speaker-card__tag">Keynote</span>
-            <span class="speaker-card__name">Dominique Righetto</span>
-            <span class="role">Subject Matter Expert in Application Security</span>
-            <span class="speaker-card__company">Thales</span>
-          </summary>
-          <div class="speaker-card__bio">
-            <p>Dominique Righetto, also known by the alias righettod, is a passionate Application Security specialist based in Luxembourg. Highly involved in knowledge sharing and the cybersecurity community, he has been contributing for many years to open-source projects and initiatives dedicated to improving software security.</p>
-            <p>He currently works at Thales Cybersecurity Services as a Subject Matter Expert in Application Security. Since 2011, he has also been actively involved with OWASP, contributing to several projects and currently leading the OWASP Secure Headers Project.</p>
-            <p>Alongside his professional activities, Dominique is involved in vulnerability research, open-source development, teaching, and cybersecurity conferences, with a strong focus on practical and accessible application security.</p>
-            <p class="speaker-card__session"><span class="badge badge--keynote">Keynote</span> <a href="../schedule/index.html">The Devil Is in the Payloads: The Grueling Journey of Implementing a File Transfer Feature</a></p>
-          </div>
-        </details>
-        {% comment %} Christophe Cressend (added 2026-09-30): title, bio and photo from
-             the client; he gives Agilitest's 14:30 keynote. {% endcomment %}
-        <details class="card speaker-card" data-logo="../assets/img/agilitest-logo-400.webp" data-logo-alt="Agilitest">
-          <summary>
-            <picture class="speaker-card__photo speaker-photo--christophe-cressend" aria-hidden="true"><source type="image/webp" srcset="../assets/img/speaker-christophe-cressend-480.webp"><img src="../assets/img/speaker-christophe-cressend-480.jpg" width="480" height="480" alt="Christophe Cressend, Agilitest" loading="lazy" decoding="async"></picture>
-            <span class="badge badge--keynote speaker-card__tag">Keynote</span>
-            <span class="speaker-card__name">Christophe Cressend</span>
-            <span class="role">CEO &amp; Co-Founder</span>
-            <span class="speaker-card__company">Agilitest</span>
-          </summary>
-          <div class="speaker-card__bio">
-            <p>Christophe Cressend is CEO and Co-Founder of Agilitest, a company specialising in functional test automation.</p>
-            <p>He founded Agilitest with CTO and Co-Founder Pierre Huber with a clear objective: make functional test automation simple and intuitive enough for every member of a development team, while ensuring that automated tests remain stable and robust as applications evolve.</p>
-            <p>Agilitest provides an intuitive test automation platform designed for both technical and non-technical users. Its approach enables teams to create, maintain and execute automated functional tests across web, desktop, mobile and web-service technologies, while maintaining a clear and continuous view of software quality.</p>
-            <p>As Agile practices and DevOps integration continue to reshape software delivery, Christophe focuses on making test automation more accessible, reliable and sustainable. His current work also explores the role of artificial intelligence in testing, with an emphasis on AI-powered, human-controlled and deterministic test automation.</p>
-            <p class="speaker-card__session"><span class="badge badge--keynote">Keynote</span> <a href="../schedule/index.html">From User Stories to AI-Generated Automated Tests: Keeping Business Users in Control, 14:30</a></p>
-            <p class="speaker-card__session"><span class="badge badge--workshop">Workshop 3</span> <a href="../schedule/index.html">From User Story to Automated Test with Agilitest, 16:00, with Maxime Goanvic</a></p>
-          </div>
-        </details>
-        <details class="card speaker-card" data-logo="/assets/img/uni-lu-logo-400.webp" data-logo-alt="University of Luxembourg">
-          <summary>
-            <picture class="speaker-card__photo speaker-photo--domenico-bianculli" aria-hidden="true"><source type="image/webp" srcset="../assets/img/speaker-domenico-bianculli-480.webp"><img src="../assets/img/speaker-domenico-bianculli-480.jpg" width="480" height="480" alt="Domenico Bianculli, University of Luxembourg" loading="lazy" decoding="async"></picture>
-            <span class="badge badge--keynote speaker-card__tag">Keynote</span>
-            <span class="speaker-card__name">Domenico Bianculli</span>
-            <span class="role">Associate Professor &amp; Chief Scientist in Software Engineering</span>
-            <span class="speaker-card__company">University of Luxembourg</span>
-          </summary>
-          <div class="speaker-card__bio">
-            <p>Domenico Bianculli is an Associate Professor and Chief Scientist in software engineering at the University of Luxembourg, where he heads the Software Verification and Validation research group at the Interdisciplinary Centre for ICT Security, Reliability, and Trust (SnT).</p>
-            <p>He received his PhD from the Faculty of Informatics of the University of Lugano, Switzerland, under the supervision of Prof. Carlo Ghezzi.</p>
-            <p>His research focuses on software engineering, with particular emphasis on the specification, verification and validation of software systems. His current interests include run-time verification, specification languages, log analysis, program analysis and regulatory compliance.</p>
-            <p class="speaker-card__session"><span class="badge badge--keynote">Keynote</span> <a href="../schedule/index.html">Mining What Your Users Really Do for Better Software Testing, 15:00, with Seung Yeob Shin and Ritabrata Banerjee</a></p>
-          </div>
-        </details>
-        {% comment %} Seung Yeob Shin (added 2026-10-07; role, photo and bio from his
-             LinkedIn profile, replace them when the client sends his own).
-             Co-presents the 15:00 University of Luxembourg talk with Domenico
-             Bianculli and Ritabrata Banerjee (2026-10-09). {% endcomment %}
-        <details class="card speaker-card" data-logo="/assets/img/uni-lu-logo-400.webp" data-logo-alt="University of Luxembourg">
-          <summary>
-            <picture class="speaker-card__photo speaker-photo--seung-yeob-shin" aria-hidden="true"><source type="image/webp" srcset="../assets/img/speaker-seung-yeob-shin-480.webp"><img src="../assets/img/speaker-seung-yeob-shin-480.jpg" width="480" height="480" alt="Seung Yeob Shin, University of Luxembourg" loading="lazy" decoding="async"></picture>
-            <span class="badge badge--keynote speaker-card__tag">Keynote</span>
-            <span class="speaker-card__name">Seung Yeob Shin</span>
-            <span class="role">Research Scientist</span>
-            <span class="speaker-card__company">University of Luxembourg</span>
-          </summary>
-          <div class="speaker-card__bio">
-            <p>Seung Yeob Shin is a Research Scientist at the University of Luxembourg, where he has worked since 2016, first as a Research Associate.</p>
-            <p>Before turning to research, he spent more than five years as a Software Engineer at Samsung Electronics in South Korea.</p>
-            <p class="speaker-card__session"><span class="badge badge--keynote">Keynote</span> <a href="../schedule/index.html">Mining What Your Users Really Do for Better Software Testing, 15:00, with Domenico Bianculli and Ritabrata Banerjee</a></p>
-          </div>
-        </details>
-        {% comment %} Ouamar Nedil: bio and title from the client (2026-10-08). {% endcomment %}
-        <details class="card speaker-card" data-logo="/assets/img/octoperf-logo-400.webp" data-logo-alt="OctoPerf">
-          <summary>
-            <picture class="speaker-card__photo speaker-photo--ouamar-nedil" aria-hidden="true"><source type="image/webp" srcset="../assets/img/speaker-ouamar-nedil-480.webp"><img src="../assets/img/speaker-ouamar-nedil-480.jpg" width="480" height="480" alt="Ouamar Nedil, OctoPerf" loading="lazy" decoding="async"></picture>
-            <span class="badge badge--workshop speaker-card__tag">Workshop</span>
-            <span class="speaker-card__name">Ouamar Nedil</span>
-            <span class="role">Support and Performance Engineering Director</span>
-            <span class="speaker-card__company">OctoPerf</span>
-          </summary>
-          <div class="speaker-card__bio">
-            <p>Ouamar Nedil is the Support and Performance Engineering Director at OctoPerf, an enterprise-grade performance and load testing platform. With more than a decade of experience in performance testing, he works across product, engineering and customer support, and is closely involved in OctoPerf&rsquo;s AI-assisted testing work, including its MCP server.</p>
-            <p class="speaker-card__session"><span class="badge badge--workshop">Workshop</span> <a href="../schedule/index.html">AI &amp; Performance Testing: an end-to-end performance testing campaign in natural language, from scripting to analysis</a></p>
-          </div>
-        </details>
-        {% comment %} Cristiano Cunha (added 2026-11-05): title and session from the
-             client; no bio sent, so the card says only that. Photo reused
-             from his LSTE 2025 profile, replace it if the client sends one. {% endcomment %}
-        <details class="card speaker-card" data-logo="../assets/img/xray-logo-400.webp" data-logo-alt="Xray">
-          <summary>
-            <picture class="speaker-card__photo speaker-photo--cristiano-cunha" aria-hidden="true"><source type="image/webp" srcset="../assets/img/speaker-cristiano-cunha-480.webp"><img src="../assets/img/speaker-cristiano-cunha-480.jpg" width="480" height="480" alt="Cristiano Cunha, Xray" loading="lazy" decoding="async"></picture>
-            <span class="badge badge--workshop speaker-card__tag">Workshop</span>
-            <span class="speaker-card__name">Cristiano Cunha</span>
-            <span class="role">Solution Architect</span>
-            <span class="speaker-card__company">Xray</span>
-          </summary>
-          <div class="speaker-card__bio">
-            <p>Cristiano Cunha is a Solution Architect at Xray.</p>
-            <p class="speaker-card__session"><span class="badge badge--workshop">Workshop 2</span> <a href="../schedule/index.html">AI Meets Test Management: Unlock Faster, Smarter QA with Xray, 14:25</a></p>
-          </div>
-        </details>
-        {% comment %} Maxime Goanvic (added 2026-09-30): title and bio from the client;
-             he runs Agilitest's Workshop 3 at 16:00. No photo yet, hence the
-             initials square and no homepage carousel slide. {% endcomment %}
-        <details class="card speaker-card" data-logo="../assets/img/agilitest-logo-400.webp" data-logo-alt="Agilitest">
-          <summary>
-            <picture class="speaker-card__photo speaker-photo--maxime-goanvic" aria-hidden="true"><source type="image/webp" srcset="../assets/img/speaker-maxime-goanvic-480.webp"><img src="../assets/img/speaker-maxime-goanvic-480.jpg" width="480" height="480" alt="Maxime Goanvic, Agilitest" loading="lazy" decoding="async"></picture>
-            <span class="badge badge--workshop speaker-card__tag">Workshop</span>
-            <span class="speaker-card__name">Maxime Goanvic</span>
-            <span class="role">Solution Consultant &amp; Trainer</span>
-            <span class="speaker-card__company">Agilitest</span>
-          </summary>
-          <div class="speaker-card__bio">
-            <p>Maxime Goanvic is a Solution Consultant and Trainer at Agilitest, specialising in software quality, functional test automation and QA strategy.</p>
-            <p>He supports QA, Product and development teams in designing, deploying and maintaining robust, readable and sustainable test automation strategies. His work focuses on helping organisations reduce test debt, improve coverage and build test environments that remain maintainable over time.</p>
-            <p>With a background in computer engineering and experience working with QA teams, developers and IT departments across different organisational contexts, Maxime combines technical expertise with a strong understanding of business needs. He helps teams implement accessible automation approaches that can be understood and used by both technical and non-technical profiles.</p>
-            <p>At Agilitest, he works with organisations to structure their functional testing practices across web, desktop, mobile, API and enterprise environments, combining tooling, QA best practices and team enablement.</p>
-            <p>He also delivers training and regularly shares his experience on test automation, QA strategy, test industrialisation and the adoption of maintainable automation practices.</p>
-            <p class="speaker-card__session"><span class="badge badge--workshop">Workshop 3</span> <a href="../schedule/index.html">From User Story to Automated Test: A Live Demonstration of AI Generation, Human Recording, Manual Correction and Self-Healing with Agilitest, 16:00, with Christophe Cressend</a></p>
-          </div>
-        </details>
-        {% comment %} Ritabrata Banerjee (added 2026-09-29): co-presents the 15:00
-             keynote. Removed from Workshop 4 on 2026-11-13 (client). {% endcomment %}
-        <details class="card speaker-card" data-logo="../assets/img/QGUARD_01-logo-400.webp" data-logo-alt="Q-Guard">
-          <summary>
-            <picture class="speaker-card__photo speaker-photo--ritabrata-banerjee" aria-hidden="true"><source type="image/webp" srcset="../assets/img/speaker-ritabrata-banerjee-480.webp"><img src="../assets/img/speaker-ritabrata-banerjee-480.jpg" width="480" height="480" alt="Ritabrata Banerjee, Q-Leap" loading="lazy" decoding="async"></picture>
-            <span class="badge badge--keynote speaker-card__tag">Keynote</span>
-            <span class="speaker-card__name">Ritabrata Banerjee</span>
-            <span class="role">Project Lead, Technical Delivery &amp; Client Engagement</span>
-            <span class="speaker-card__company">Q-Leap</span>
-          </summary>
-          <div class="speaker-card__bio">
-            <p>Ritabrata Banerjee is Project Lead for Technical Delivery and Client Engagement at Q-Leap, where he has worked on Q-Guard, the company&rsquo;s test automation solution, since 2023. Reporting to the CEO, he drives product initiatives from solution design to client proofs of concept and production rollout.</p>
-            <p>With 14 years of experience in cloud-native platforms and enterprise systems, he previously worked as Tech Lead at Satisco, as Lab DevOps Engineer at Amazon Web Services and, for six years, as IT Analyst at Tata Consultancy Services. His expertise spans AWS and Azure, microservices, DevOps and event-driven architectures.</p>
-            <p>At LSTE 2025 he co-led the Demo Room session &ldquo;Experience No-Code Test Automation in Action: Create Your First Automated Test with Q-Guard&rdquo;.</p>
-            <p class="speaker-card__session"><span class="badge badge--keynote">Keynote</span> <a href="../schedule/index.html">Mining What Your Users Really Do for Better Software Testing, 15:00, with Domenico Bianculli and Seung Yeob Shin</a></p>
-          </div>
-        </details>
-        {% comment %} Sylvain Perez (added 2026-09-29, client): leads Workshop 5 (Q-Bot).
-             Jonathan Lopez removed 2026-11-13 (client):
-             Julien alone leads Workshop 4. {% endcomment %}
-        {% comment %} Julien Desmulier (added 2026-10-12, client): leads Workshop 4
-             (Q-Guard). Role, bio and photo from his q-leap.eu team page,
-             translated from French. {% endcomment %}
-        <details class="card speaker-card" data-logo="../assets/img/QGUARD_01-logo-400.webp" data-logo-alt="Q-Guard">
-          <summary>
-            <picture class="speaker-card__photo speaker-photo--julien-desmulier" aria-hidden="true"><source type="image/webp" srcset="../assets/img/speaker-julien-desmulier-480.webp"><img src="../assets/img/speaker-julien-desmulier-480.jpg" width="480" height="480" alt="Julien Desmulier, Q-Leap" loading="lazy" decoding="async"></picture>
-            <span class="badge badge--workshop speaker-card__tag">Workshop</span>
-            <span class="speaker-card__name">Julien Desmulier</span>
-            <span class="role">ISTQB Certified Trainer &amp; Test Centre Manager</span>
-            <span class="speaker-card__company">Q-Leap</span>
-          </summary>
-          <div class="speaker-card__bio">
-            <p>Julien Desmulier has more than ten years of experience in software testing, with particularly deep expertise in the telecommunications, aviation and finance sectors. As an ISTQB certified trainer, he coaches and trains development and test teams at Q-Leap&rsquo;s clients to improve their quality assurance processes.</p>
-            <p>His skills cover both the strategic side of quality assurance within organisations and the technical side of test automation and performance testing.</p>
-            <p class="speaker-card__session"><span class="badge badge--workshop">Workshop 4</span> <a href="../schedule/index.html">Same Starting Point for Testers and AI: Q-Guard Knows How Your Application Is Really Used, 16:40</a></p>
-          </div>
-        </details>
-        <details class="card speaker-card" data-logo="../assets/img/QLEAP_01-logo-400.webp" data-logo-alt="Q-Leap">
-          <summary>
-            <picture class="speaker-card__photo speaker-photo--sylvain-perez" aria-hidden="true"><source type="image/webp" srcset="../assets/img/speaker-sylvain-perez-480.webp"><img src="../assets/img/speaker-sylvain-perez-480.jpg" width="480" height="480" alt="Sylvain Perez, Q-Leap" loading="lazy" decoding="async"></picture>
-            <span class="badge badge--workshop speaker-card__tag">Workshop</span>
-            <span class="speaker-card__name">Sylvain Perez</span>
-            <span class="role">CEO of Q-Leap &middot; CTO &amp; Product Manager, Q-BOT</span>
-            <span class="speaker-card__company">Q-Leap</span>
-          </summary>
-          <div class="speaker-card__bio">
-            <p>Sylvain Perez is CEO of Q-Leap, the Luxembourg software quality company that organises LSTE, and CTO and Product Manager of Q-BOT.</p>
-            <p>He joined Q-Leap in 2014 as Senior Solution Architect and has led the company since 2016. Before that, he spent more than fifteen years building enterprise software as an engineer and solution architect, notably at Soci&eacute;t&eacute; G&eacute;n&eacute;rale, Sword Group, RBC Investor Services and Arhs Cube.</p>
-            <p>Alongside Q-Leap, he is co-founder of Hippocrate, which develops Sigmund, a practice-management application for mental health professionals in Luxembourg, and a founding board member of LinkFacts.</p>
-            <p>At LSTE 2025 he opened the event and co-led the hands-on lab &ldquo;Automating Mobile 2FA in Secured Environments with Q-Bot&rdquo;.</p>
-            <p class="speaker-card__session"><span class="badge badge--workshop">Workshop 5</span> <a href="../schedule/index.html">Breaking the 2FA Testing Barrier with Q-Bot, 15:05, with Nikola Krstic and Jo&atilde;o Portugu&ecirc;s</a></p>
-          </div>
-        </details>
-        {% comment %} Nikola Krstic and João Português (added 2026-10-07): they run
-             Workshop 5 (Q-Bot) with Sylvain Perez. Roles, bios and photos
-             from the Q-Bot "About" page (q-bot.eu/a-propos.html), translated
-             from French. POST has no logo file on the site yet, so João's
-             card shows none. {% endcomment %}
-        <details class="card speaker-card" data-logo="../assets/img/QLEAP_01-logo-400.webp" data-logo-alt="Q-Leap">
-          <summary>
-            <picture class="speaker-card__photo speaker-photo--nikola-krstic" aria-hidden="true"><source type="image/webp" srcset="../assets/img/speaker-nikola-krstic-480.webp"><img src="../assets/img/speaker-nikola-krstic-480.jpg" width="480" height="480" alt="Nikola Krstic, Q-Leap" loading="lazy" decoding="async"></picture>
-            <span class="badge badge--workshop speaker-card__tag">Workshop</span>
-            <span class="speaker-card__name">Nikola Krstic</span>
-            <span class="role">Technical Tester</span>
-            <span class="speaker-card__company">Q-Leap</span>
-          </summary>
-          <div class="speaker-card__bio">
-            <p>Nikola Krstic is a technical tester at Q-Leap. He has worked for several years in demanding environments, particularly in the banking sector, and his hands-on experience feeds directly into the development of Q-Bot.</p>
-            <p class="speaker-card__session"><span class="badge badge--workshop">Workshop 5</span> <a href="../schedule/index.html">Breaking the 2FA Testing Barrier with Q-Bot, 15:05, with Sylvain Perez and Jo&atilde;o Portugu&ecirc;s</a></p>
-          </div>
-        </details>
-        <details class="card speaker-card">
-          <summary>
-            <picture class="speaker-card__photo speaker-photo--joao-portugues" aria-hidden="true"><source type="image/webp" srcset="../assets/img/speaker-joao-portugues-480.webp"><img src="../assets/img/speaker-joao-portugues-480.jpg" width="480" height="480" alt="Jo&atilde;o Portugu&ecirc;s, POST Luxembourg" loading="lazy" decoding="async"></picture>
-            <span class="badge badge--workshop speaker-card__tag">Workshop</span>
-            <span class="speaker-card__name">Jo&atilde;o Portugu&ecirc;s</span>
-            <span class="role">Technical Tester</span>
-            <span class="speaker-card__company">POST Luxembourg</span>
-          </summary>
-          <div class="speaker-card__bio">
-            <p>After several years at Q-Leap, Jo&atilde;o Portugu&ecirc;s joined the Testing Factory of POST Luxembourg. He still contributes to the development of Q-Bot, bringing his expertise in test environments and automation.</p>
-            <p class="speaker-card__session"><span class="badge badge--workshop">Workshop 5</span> <a href="../schedule/index.html">Breaking the 2FA Testing Barrier with Q-Bot, 15:05, with Sylvain Perez and Nikola Krstic</a></p>
-          </div>
-        </details>
-        {% comment %} Gerd Fladrich (added 2026-10-27): OpenText's keynote speaker, named
-             by the client. Role, company, photo and bio from his LinkedIn
-             profile (he is an independent consultant, Fladrich Consulting);
-             replace them when OpenText sends their own. Photo sent by the
-             client (2026-10-30), a cut-out set on the light grey of the other
-             studio portraits. {% endcomment %}
-        <details class="card speaker-card" data-logo="/assets/img/opentext-logo-400.webp" data-logo-alt="OpenText">
-          <summary>
-            <picture class="speaker-card__photo speaker-photo--gerd-fladrich" aria-hidden="true"><source type="image/webp" srcset="../assets/img/speaker-gerd-fladrich-480.webp"><img src="../assets/img/speaker-gerd-fladrich-480.jpg" width="480" height="480" alt="Gerd Fladrich, Fladrich Consulting" loading="lazy" decoding="async"></picture>
-            <span class="badge badge--keynote speaker-card__tag">Keynote</span>
-            <span class="speaker-card__name">Gerd Fladrich</span>
-            <span class="role">Senior Enterprise ALM &amp; Quality Transformation Consultant</span>
-            <span class="speaker-card__company">Fladrich Consulting</span>
-          </summary>
-          <div class="speaker-card__bio">
-            <p>Gerd Fladrich has more than 20 years of experience in quality engineering, test management and enterprise ALM.</p>
-            <p>He helps organisations in banking, insurance, the public sector and other regulated industries set up efficient software delivery processes, with a strong focus on quality, traceability, compliance and transparency.</p>
-            <p>He has extensive experience with OpenText ADM Octane, Jira/Xray and Azure DevOps, agile delivery, DevOps integration, requirements management, test governance and enterprise-wide quality transformation.</p>
-            <p class="speaker-card__session"><span class="badge badge--keynote">Keynote</span> <a href="../schedule/index.html">Beyond Jira: Where Testing Meets Continuous Delivery, 16:30</a></p>
-          </div>
-        </details>
-        {% comment %} Jerry Saelemakers (added 2026-11-21): OpenText's second keynote,
-             17:30, in the slot left by Dominique Righetto. Bio from the client;
-             photo sent by the client 2026-11-23 (also on the homepage carousel). {% endcomment %}
-        <details class="card speaker-card" data-logo="/assets/img/opentext-logo-400.webp" data-logo-alt="OpenText">
-          <summary>
-            <picture class="speaker-card__photo speaker-photo--jerry-saelemakers" aria-hidden="true"><source type="image/webp" srcset="../assets/img/speaker-jerry-saelemakers-480.webp"><img src="../assets/img/speaker-jerry-saelemakers-480.jpg" width="480" height="480" alt="Jerry Saelemakers, OpenText" loading="lazy" decoding="async"></picture>
-            <span class="badge badge--keynote speaker-card__tag">Keynote</span>
-            <span class="speaker-card__name">Jerry Saelemakers</span>
-            <span class="role">Principal Solutions Consultant</span>
-            <span class="speaker-card__company">OpenText</span>
-          </summary>
-          <div class="speaker-card__bio">
-            <p>With more than 25 years in enterprise software, Jerry Saelemakers has seen software delivery evolve from traditional development and testing models to DevOps, continuous testing and now AI-assisted engineering.</p>
-            <p>As a Principal Solutions Consultant at OpenText, he works with enterprise customers on modernizing software delivery, with a strong focus on quality, performance engineering, automation and the practical application of AI.</p>
-            <p>His focus is not technology for technology&rsquo;s sake, but how it can help teams deliver faster, reduce risk and build confidence at scale.</p>
-            <p class="speaker-card__session"><span class="badge badge--keynote">Keynote</span> <a href="../schedule/index.html">Your Functional Tests Are Green. Your Users Are Still Waiting..., 17:30</a></p>
-          </div>
-        </details>
-        {% comment %} Patricia Mateus (added 2026-11-09): TestRail's Workshop 6 replaces the
-             Sembi slot (sponsor email). Photo added 2026-11-12; no role or bio yet,
-             and no homepage carousel slide. {% endcomment %}
-        <details class="card speaker-card" data-logo="../assets/img/testrail-logo-400.webp" data-logo-alt="TestRail by Sembi">
-          <summary>
-            <picture class="speaker-card__photo speaker-photo--patricia-mateus" aria-hidden="true"><source type="image/webp" srcset="../assets/img/speaker-patricia-mateus-480.webp"><img src="../assets/img/speaker-patricia-mateus-480.jpg" width="480" height="480" alt="Patricia Mateus, TestRail" loading="lazy" decoding="async"></picture>
-            <span class="badge badge--workshop speaker-card__tag">Workshop</span>
-            <span class="speaker-card__name">Patricia Mateus</span>
-            <span class="speaker-card__company">TestRail</span>
-          </summary>
-          <div class="speaker-card__bio">
-            <p class="speaker-card__session"><span class="badge badge--workshop">Workshop 6</span> <a href="../schedule/index.html">Test Management in the Age of AI: From Basics to MCP, 17:30</a></p>
-          </div>
-        </details>
-        {% comment %} Emiliana Pali and Alessandro Merola (added 2026-10-28): LNDS keynote,
-             title, abstract and photos from the client; roles and bios still
-             to come. {% endcomment %}
-        <details class="card speaker-card" data-logo="/assets/img/lnds-logo-400.webp" data-logo-alt="LNDS">
-          <summary>
-            <picture class="speaker-card__photo speaker-photo--emiliana-pali" aria-hidden="true"><source type="image/webp" srcset="../assets/img/speaker-emiliana-pali-480.webp"><img src="../assets/img/speaker-emiliana-pali-480.jpg" width="480" height="480" alt="Emiliana Pali, LNDS, Luxembourg National Data Service" loading="lazy" decoding="async"></picture>
-            <span class="badge badge--keynote speaker-card__tag">Keynote</span>
-            <span class="speaker-card__name">Emiliana Pali</span>
-            <span class="speaker-card__company">LNDS, Luxembourg National Data Service</span>
-          </summary>
-          <div class="speaker-card__bio">
-            <p class="speaker-card__session"><span class="badge badge--keynote">Keynote</span> <a href="../schedule/index.html">I Told the AI to Write My Tests. It Did. Now What?, 16:00, with Alessandro Merola</a></p>
-          </div>
-        </details>
-        <details class="card speaker-card" data-logo="/assets/img/lnds-logo-400.webp" data-logo-alt="LNDS">
-          <summary>
-            <picture class="speaker-card__photo speaker-photo--alessandro-merola" aria-hidden="true"><source type="image/webp" srcset="../assets/img/speaker-alessandro-merola-480.webp"><img src="../assets/img/speaker-alessandro-merola-480.jpg" width="480" height="480" alt="Alessandro Merola, LNDS, Luxembourg National Data Service" loading="lazy" decoding="async"></picture>
-            <span class="badge badge--keynote speaker-card__tag">Keynote</span>
-            <span class="speaker-card__name">Alessandro Merola</span>
-            <span class="speaker-card__company">LNDS, Luxembourg National Data Service</span>
-          </summary>
-          <div class="speaker-card__bio">
-            <p class="speaker-card__session"><span class="badge badge--keynote">Keynote</span> <a href="../schedule/index.html">I Told the AI to Write My Tests. It Did. Now What?, 16:00, with Emiliana Pali</a></p>
-          </div>
-        </details>
-        {% comment %} Atreyam (Leo) Sharma (added 2026-11-12): closes the day (client,
-             2026-11-10). Kept last in the grid on purpose (client). Photo and
-             facts from his LinkedIn profile and the 2025 MC news article. {% endcomment %}
-        <details class="card speaker-card">
-          <summary>
-            <picture class="speaker-card__photo speaker-photo--atreyam-leo-sharma" aria-hidden="true"><source type="image/webp" srcset="../assets/img/speaker-atreyam-leo-sharma-480.webp"><img src="../assets/img/speaker-atreyam-leo-sharma-480.jpg" width="480" height="480" alt="Atreyam (Leo) Sharma, Workshop4Me" loading="lazy" decoding="async"></picture>
-            <span class="badge badge--host speaker-card__tag">Closing</span>
-            <span class="speaker-card__name">Atreyam (Leo) Sharma</span>
-            <span class="role">Co-Founder &amp; Vice President (Technology)</span>
-            <span class="speaker-card__company">Workshop4Me</span>
-          </summary>
-          <div class="speaker-card__bio">
-            <p>Atreyam (Leo) Sharma is Co-Founder and Vice President (Technology) at Workshop4Me, where he brings his engineering background to youth technology education and innovative learning approaches.</p>
-            <p>He is active in Luxembourg&rsquo;s AI and digital ecosystem: at Nexus Luxembourg 2026 he moderated the panel &ldquo;Applied AI: Turning Intelligence into Real-World Impact&rdquo;, and at the United Nations Digital Cooperation Day 2026 in New York he took part in a roundtable on local action for digital inclusion, representing L&euml;tz Make SDGs Happen and Workshop4Me.</p>
-            <p>In 2026 he was named one of the Faces of Luxembourg by LuXembourg &ndash; Let&rsquo;s Make It Happen, together with Avanti Sharma, whom he already supported on stage at LSTE 2025.</p>
-            <p class="speaker-card__session"><span class="badge badge--keynote">Closing</span> <a href="../schedule/index.html">Closes the day at 18:20</a></p>
-          </div>
-        </details>
+      <div class="schedule-empty reveal">
+        <i class="fa-solid fa-microphone" aria-hidden="true"></i>
+        <p class="schedule-empty__title">LSTE 2027 speakers coming soon</p>
+        <p class="schedule-empty__desc">Keynotes and hands-on workshops by Luxembourg&rsquo;s software testing community. Have something to share? <a href="../call-for-speakers/index.html">Answer the call for speakers</a>. Looking back? Meet <a href="../previous-editions/edition-2026/index.html#speakers">the LSTE 2026 speakers</a>.</p>
       </div>
 
-      <p class="text-center reveal" style="margin-top:var(--space-6);"><a class="btn btn--primary" href="../schedule/index.html">View the programme <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></p>
+      <div class="speaker-grid reveal">
+      </div>
 
       {% comment %} One dialog, repopulated from whichever card was opened. {% endcomment %}
       <div class="modal-backdrop" id="speaker-modal" role="dialog" aria-modal="true" aria-labelledby="speaker-modal-name" hidden>
@@ -586,6 +239,6 @@
 <!--FOOTER_END-->
 
 <button id="back-to-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i></button>
-<script src="../assets/js/main.js?v=c2ca6c46" defer></script>
+<script src="../assets/js/main.js?v=cc7feef7" defer></script>
 </body>
 </html>

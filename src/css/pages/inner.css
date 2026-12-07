@@ -934,3 +934,10 @@
 .edition-nav { padding: var(--space-6) 0; border-top: 1px solid var(--color-border); }
 .edition-nav__inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-3) var(--space-6); }
 .edition-nav .back-link { margin-bottom: 0; }
+
+/* Edition 2026 page (2026-12-07): one page for the recap, speakers and
+   programme, so the hero carries a small "on this page" jump list. */
+.edition-jump { display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-5); margin-top: var(--space-6); font-family: var(--font-mono, monospace); font-size: 0.8125rem; letter-spacing: 0.06em; text-transform: uppercase; }
+.edition-jump a { color: var(--color-muted); text-decoration: none; border-bottom: 1px solid transparent; padding-bottom: 2px; }
+.edition-jump a:hover, .edition-jump a:focus-visible { color: var(--color-lime); border-bottom-color: currentColor; }
+#speakers, #programme, #sponsors, #photos { scroll-margin-top: var(--header-h); }

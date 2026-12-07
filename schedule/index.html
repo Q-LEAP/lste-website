@@ -7,12 +7,13 @@ redirect_from:
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Programme: LSTE 2026 Schedule (Archive)</title>
-<meta name="description" content="The LSTE 2026 programme as it ran on 26 November 2026 in Luxembourg City: keynotes, hands-on workshops and the exhibitor area. LSTE 2027 programme to come.">
+<title>Programme: LSTE 2027</title>
+<meta name="robots" content="noindex, follow">
+<meta name="description" content="The LSTE 2027 programme, 25 November 2027 at Hôtel Parc Belle-Vue, Luxembourg City: keynotes, hands-on workshops and the exhibitor area. Coming soon.">
 <link rel="canonical" href="https://www.lste.lu/schedule/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Programme: LSTE">
-<meta property="og:description" content="The LSTE 2026 programme, hour by hour. The LSTE 2027 programme will be announced here.">
+<meta property="og:title" content="Programme: LSTE 2027">
+<meta property="og:description" content="The LSTE 2027 programme will be announced here.">
 <meta property="og:url" content="https://www.lste.lu/schedule/">
 <meta property="og:image" content="https://www.lste.lu/assets/img/Conference-LSTE-2024--C2-A9Silicon-Luxembourg-scaled-1200.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -23,7 +24,7 @@ redirect_from:
 <link rel="preload" href="../assets/fonts/space-grotesk-variable.woff2?v=a0d054c4" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/hanken-grotesk-variable.woff2?v=e9201edd" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/jetbrains-mono-500.woff2?v=615a7673" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/css/styles.css?v=680696e4">
+<link rel="stylesheet" href="../assets/css/styles.css?v=baeb6bec">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -60,7 +61,9 @@ redirect_from:
          (Programme, Speakers, Sponsors) are grouped under an "Edition 2026"
          dropdown; Venue leaves the header (2027 venue not announced yet);
          Call for Speakers and Become a sponsor are top-level links. The
-         ticket button names 2027. Layout unchanged: logo left, links and
+         ticket button names 2027 ("Free 2027 ticket", short, 2026-12-07).
+         Edition 2026 = one merged page (/previous-editions/edition-2026/,
+         2026-12-07); /schedule/ and /speakers/ are hidden 2027 pages. Layout unchanged: logo left, links and
          ticket button on the far right (margin-left:auto on .main-nav, see
          components.css). News & Press stays footer-only. {% endcomment %}
     <nav class="main-nav" aria-label="Primary">
@@ -68,9 +71,10 @@ redirect_from:
         <li class="main-nav-item--dropdown">
           <button type="button" class="main-nav-link main-nav-link--dropdown" id="nav-2026-trigger" aria-expanded="false" aria-haspopup="true" aria-controls="nav-2026-menu">Edition 2026 <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></button>
           <ul class="main-nav-dropdown" id="nav-2026-menu" aria-labelledby="nav-2026-trigger" hidden>
-            <li><a href="../schedule/index.html">Programme</a></li>
-            <li><a href="../speakers/index.html">Speakers</a></li>
-            <li><a href="../index.html#sponsors">Sponsors</a></li>
+            <li><a href="../previous-editions/edition-2026/index.html">Overview</a></li>
+            <li><a href="../previous-editions/edition-2026/index.html#speakers">Speakers</a></li>
+            <li><a href="../previous-editions/edition-2026/index.html#programme">Programme</a></li>
+            <li><a href="../previous-editions/edition-2026/index.html#sponsors">Sponsors</a></li>
           </ul>
         </li>
         <li><a class="main-nav-link" href="../call-for-speakers/index.html">Call for Speakers</a></li>
@@ -88,7 +92,7 @@ redirect_from:
     </nav>
 
     <div class="header-actions">
-      <a class="btn btn--primary header-register-btn" href="../register/index.html">Get your free 2027 ticket <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+      <a class="btn btn--primary header-register-btn" href="../register/index.html">Free 2027 ticket <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
       <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="mobile-nav-panel" aria-label="Open menu">
         <span></span><span></span><span></span>
       </button>
@@ -101,11 +105,10 @@ redirect_from:
      ticket button; every other page is in the footer. {% endcomment %}
 <div class="mobile-nav-panel" id="mobile-nav-panel" lang="en">
   <ul class="mobile-nav-list">
-    <li><a href="../schedule/index.html">Edition 2026 · Programme</a></li>
-    <li><a href="../speakers/index.html">Edition 2026 · Speakers</a></li>
+    <li><a href="../previous-editions/edition-2026/index.html">Edition 2026</a></li>
     <li><a href="../call-for-speakers/index.html">Call for Speakers</a></li>
     <li><a href="../become-a-sponsor/index.html">Become a sponsor</a></li>
-    <li><a class="btn btn--primary btn--block" href="../register/index.html">Get your free 2027 ticket</a></li>
+    <li><a class="btn btn--primary btn--block" href="../register/index.html">Free 2027 ticket</a></li>
   </ul>
 </div>
 
@@ -113,17 +116,18 @@ redirect_from:
 
 <main id="main">
 
-  {% comment %} Dedicated programme page again since 2026-09-29, at the client's
-       request (it was a redirect to /#programme for a few hours). Same
-       grid as the homepage, from initSchedule()'s SESSIONS in
-       src/js/main.js. One sentence before the grid, no more: the client
-       found the old hero too wordy. {% endcomment %}
+  {% comment %} LSTE 2027 programme page (2026-12-07, client): hidden for now —
+       out of the menu, noindex, out of the sitemap. The 2026 grid moved to
+       /previous-editions/edition-2026/#programme. Here the grid is tagged
+       data-edition="2027", so initSchedule() leaves the "coming soon" state
+       on. Going live in 2027: give initSchedule the 2027 sessions, drop the
+       data-edition gate and the robots noindex, and link it from the nav. {% endcomment %}
   <section class="page-hero">
     <div class="container">
-      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html">Home</a><span class="sep" aria-hidden="true">/</span><span aria-current="page">Programme</span></nav>
-      <span class="eyebrow eyebrow--lime">Programme &middot; Archive</span>
-      <h1>LSTE 2026 programme.</h1>
-      <p class="page-hero__intro">How the afternoon of Thursday 26 November 2026 ran at H&ocirc;tel Parc Belle-Vue. The LSTE 2027 programme (25 November 2027) will be announced here, and we&rsquo;re now looking for speakers and sponsors.</p>
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html">Home</a><span class="sep" aria-hidden="true">/</span><span aria-current="page">Programme 2027</span></nav>
+      <span class="eyebrow eyebrow--lime">Programme &middot; 25 November 2027</span>
+      <h1>LSTE 2027 programme.</h1>
+      <p class="page-hero__intro">One afternoon at H&ocirc;tel Parc Belle-Vue on Thursday 25 November 2027: keynotes, hands-on workshops and the exhibitor area. The programme will be announced here; we&rsquo;re now looking for speakers and sponsors.</p>
     </div>
   </section>
 
@@ -173,11 +177,11 @@ redirect_from:
          room/time board for desktop, a time-grouped list for mobile. {% endcomment %}
     <div id="schedule-app" hidden>
       <div class="schedule-grid-wrap">
-        <div class="schedule-grid" id="schedule-grid" aria-label="LSTE 2026 programme grid"></div>
+        <div class="schedule-grid" id="schedule-grid" aria-label="LSTE 2027 programme grid" data-edition="2027"></div>
       </div>
       <div class="schedule-mobile" id="schedule-mobile"></div>
     </div>
-    <p class="schedule-footnote">This is the programme as it ran on 26 November 2026. The LSTE 2027 programme and workshop booking will be announced on the <a href="../register/index.html#workshops">registration page</a>.</p>
+    <p class="schedule-footnote">Looking back? See <a href="../previous-editions/edition-2026/index.html#programme">the LSTE 2026 programme</a>.</p>
   </div>
   </section>
 
@@ -253,6 +257,6 @@ redirect_from:
 <!--FOOTER_END-->
 
 <button id="back-to-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i></button>
-<script src="../assets/js/main.js?v=c2ca6c46" defer></script>
+<script src="../assets/js/main.js?v=cc7feef7" defer></script>
 </body>
 </html>
