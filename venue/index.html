@@ -64,9 +64,8 @@ redirect_from:
       <span class="site-logo__tag">25 Nov 2027</span>
     </a>
 
-    {% comment %} LSTE 2027 header (client brief, 2026-12-07): the 2026 pages
-         (Programme, Speakers, Sponsors) are grouped under an "Edition 2026"
-         dropdown; Venue leaves the header (2027 venue not announced yet);
+    {% comment %} LSTE 2027 header (client brief, 2026-12-07): "Edition 2026" is a
+         single link to the one-page recap (no dropdown, client 2026-12-08); Venue leaves the header (2027 venue not announced yet);
          Call for Speakers and Become a sponsor are top-level links. The
          ticket button names 2027 ("Free 2027 ticket", short, 2026-12-07).
          Edition 2026 = one merged page (/previous-editions/edition-2026/,
@@ -75,15 +74,7 @@ redirect_from:
          components.css). News & Press stays footer-only. {% endcomment %}
     <nav class="main-nav" aria-label="Primary">
       <ul class="main-nav-list">
-        <li class="main-nav-item--dropdown">
-          <button type="button" class="main-nav-link main-nav-link--dropdown" id="nav-2026-trigger" aria-expanded="false" aria-haspopup="true" aria-controls="nav-2026-menu">Edition 2026 <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></button>
-          <ul class="main-nav-dropdown" id="nav-2026-menu" aria-labelledby="nav-2026-trigger" hidden>
-            <li><a href="../previous-editions/edition-2026/index.html">Overview</a></li>
-            <li><a href="../previous-editions/edition-2026/index.html#speakers">Speakers</a></li>
-            <li><a href="../previous-editions/edition-2026/index.html#programme">Programme</a></li>
-            <li><a href="../previous-editions/edition-2026/index.html#sponsors">Sponsors</a></li>
-          </ul>
-        </li>
+        <li><a class="main-nav-link" href="../previous-editions/edition-2026/index.html">Edition 2026</a></li>
         <li><a class="main-nav-link" href="../call-for-speakers/index.html">Call for Speakers</a></li>
         <li><a class="main-nav-link" href="../become-a-sponsor/index.html">Become a sponsor</a></li>
         <li class="main-nav-item--dropdown">
