@@ -1,5 +1,23 @@
 [
   {
+    "id": "itnation-lste-2026-testeur-se-reinvente",
+    "date": "2026-12-16",
+    "category": "press-coverage",
+    "source_type": "external",
+    "content_type": "article",
+    "title": "À l’heure de l’intelligence artificielle, le métier de testeur se réinvente",
+    "excerpt": "IT Nation looks back on LSTE 2026: around 200 professionals, Olivier Denoo’s keynote on the AI-augmented tester, sold-out hands-on workshops and the SnT × Q-Leap research on real user behaviour.",
+    "url": "https://itnation.lu/news/lste-2026-a-lheure-de-lintelligence-artificielle-le-metier-de-testeur-se-reinvente/",
+    "image": {
+      "src": "lste-2026-itnation-banner",
+      "variants": true,
+      "width": 800,
+      "height": 534,
+      "alt": "LSTE banner reading “The biggest testing event in Luxembourg” at LSTE 2026"
+    },
+    "source_name": "IT Nation"
+  },
+  {
     "id": "silicon-lste-2026-ai-speeds-up-developers",
     "date": "2026-12-01",
     "category": "press-coverage",
