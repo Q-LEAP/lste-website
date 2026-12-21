@@ -14,7 +14,7 @@ figure, price or benefit below has been invented.
 | Indicator | Where | Current value | Decision |
 |---|---|---|---|
 | Organisations 2026 | Homepage stats | 100+ | [TO CONFIRM] or remove the tile |
-| Organisations | /become-a-sponsor/ stats | 60+ (2025 figure) | same value as above, or "60+ in 2025" |
+| Organisations | /become-a-sponsor/ stats | 100+ | DECIDED 2026-12-21 (Lucas): 100+ everywhere, like the homepage. The 2025 edition pages keep their own dated figure (60+ in 2025). |
 | Sponsors | /become-a-sponsor/ | 15+ trusted sponsors | edition-2026 says "19 sponsors and partners": pick one |
 | Audience share | /become-a-sponsor/ | 100 % QA and testing-focused | source, or reword without a figure |
 | Countries | Homepage stats | 4 countries connected | source (LU, FR, BE, DE?), or remove |
